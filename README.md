@@ -52,6 +52,14 @@ Egocentric demonstrations become parameterized scenes and contact-aware control 
 
 Figure 6: π0.5 fine-tuned on 500 simulated trajectories per task succeeded on 8/11 physical pick-and-place, 5/11 bimanual and 6/11 in-hand trials. Section 4.5 also reports skill coverage increasing from 11/61 to 55/61 randomized simulation cases after refinement.
 
+### [DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library](https://arxiv.org/abs/2609.35318v2)
+
+2026-09-28 · v2 · Score 72.11 · [61 GitHub stars](https://github.com/dexagent1/DexAgent)
+
+From one egocentric video and a task prompt, DexAgent builds an executable scene and verifies object properties and robot trajectories in simulation. It retains newly written reconstruction and motion skills and their verifiers for reuse across tasks.
+
+Tables III–IV: On a bimanual robot with Sharpa hands, open-loop replay succeeded at least once in ten attempts on all 11 tasks versus six for SPIDER. With 500 generated training episodes and ten closed-loop trials per task, fine-tuned π0.5 policies succeeded in 70/110 trials (63.6%) versus SPIDER's 20/110 (18.2%).
+
 ### [Real2Gym: Building Gyms from Videos, Bringing Skills to Robots](https://arxiv.org/abs/2609.37089v2)
 
 2026-09-29 · v2 · Score 70.81 · [47 GitHub stars](https://github.com/real2gym/Real2Gym)
@@ -131,6 +139,14 @@ Tables IV–V and policy results: 343/390 simulated-success trajectories replaye
 Filtering synthetic demonstrations with fluid simulation and generating low-level actions in a compact latent space makes it possible to transfer smooth liquid transport to a physical arm. The high-level model predicts grasp and placement keyframes.
 
 Section V-C and Table II report 30 trials per policy with glass, plastic, and metal cups on a KUKA LBR iiwa 14 R820. The proposed policy trained on 1,200 synthetic episodes reached 73.33% success, compared with 50.00% for RVT-2 plus raw-action Diffusion Policy and 36.67% for pi0.5 fine-tuned on the full synthetic task dataset. On successful trials, maximum tilt was 3.96 degrees versus 5.88 and 10.56 degrees, respectively.
+
+### [Video2DoorTraversal: Push Door Traversal via Simulated Door Twins](https://arxiv.org/abs/2608.20251v1)
+
+2026-08-20 · v1 · Score 41.25 · Stars unavailable
+
+A single RGB video provides metric dimensions and handle placement for an articulated door twin. An agent refines skill parameters through simulator rollouts, then ArticuACT learns coordinated base, arm, and gripper control from randomized demonstrations and two depth views.
+
+Table V and Section IV-E: The wheel-legged robot completed 169/175 traversals (96.57%) across five physical doors versus 115/175 (65.71%) for vanilla ACT. A policy trained on one reconstructed door completed 85/105 trials (80.95%) across three structurally similar unseen doors without further training.
 
 ### [RL-Augmented MPC for Non-Gaited Legged and Hybrid Locomotion](https://arxiv.org/abs/2603.10878v1)
 

@@ -17,4 +17,4 @@ GitHub stars are snapshots of the public repository API's `stargazers_count` on 
 - GHOST (2608.29080) reconstructs a visual workspace for teleoperation. Its search result described no executable physics twin for task learning or replay.
 - DRHeC (2609.36779) focuses on camera calibration using real-to-simulation image translation. SPLIT (2604.24449) focuses on tactile sensor simulation. Both are adjacent to the interactive scene and task scope used here.
 - R2SGen (2609.23342) addresses scenario-program synthesis. Its robotics task evidence was not established during screening.
-- MATTERIX (2601.13232), DexAgent, and Video2DoorTraversal remain candidates. Their fit and evaluations were not checked against the full primary texts for this dataset.
+- The [candidate follow-up](supplement-notes.md) includes DexAgent and Video2DoorTraversal after full-text review and excludes MATTERIX because it was released in 2025. The two additional rows are in `supplement.json`.

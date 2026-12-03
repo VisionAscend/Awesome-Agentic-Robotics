@@ -36,6 +36,18 @@
     "score": 78.58
   },
   {
+    "title": "DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library",
+    "date": "2026-09-28",
+    "url": "https://arxiv.org/abs/2609.35318v2",
+    "version": "v2",
+    "insight": "From one egocentric video and a task prompt, DexAgent builds an executable scene and verifies object properties and robot trajectories in simulation. It retains newly written reconstruction and motion skills and their verifiers for reuse across tasks.",
+    "evidence": "Tables III–IV: On a bimanual robot with Sharpa hands, open-loop replay succeeded at least once in ten attempts on all 11 tasks versus six for SPIDER. With 500 generated training episodes and ten closed-loop trials per task, fine-tuned π0.5 policies succeeded in 70/110 trials (63.6%) versus SPIDER's 20/110 (18.2%).",
+    "heatUrl": "https://github.com/dexagent1/DexAgent",
+    "heat": 61,
+    "section": "Simulation",
+    "score": 72.11
+  },
+  {
     "title": "Real2Gym: Building Gyms from Videos, Bringing Skills to Robots",
     "date": "2026-09-29",
     "url": "https://arxiv.org/abs/2609.37089v2",
@@ -214,6 +226,18 @@
     "heat": 0,
     "section": "RL",
     "score": 46.07
+  },
+  {
+    "title": "Video2DoorTraversal: Push Door Traversal via Simulated Door Twins",
+    "date": "2026-08-20",
+    "url": "https://arxiv.org/abs/2608.20251v1",
+    "version": "v1",
+    "insight": "A single RGB video provides metric dimensions and handle placement for an articulated door twin. An agent refines skill parameters through simulator rollouts, then ArticuACT learns coordinated base, arm, and gripper control from randomized demonstrations and two depth views.",
+    "evidence": "Table V and Section IV-E: The wheel-legged robot completed 169/175 traversals (96.57%) across five physical doors versus 115/175 (65.71%) for vanilla ACT. A policy trained on one reconstructed door completed 85/105 trials (80.95%) across three structurally similar unseen doors without further training.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Simulation",
+    "score": 41.25
   },
   {
     "title": "Foresight: Iterative Reasoning About Clues that Matter for Navigation",
