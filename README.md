@@ -82,6 +82,14 @@ Retaining observations, actions, and execution receipts at fixed points in the r
 
 On four RoboDojo development tasks with five layouts each, anchored memory scored 80.25 mean progress versus 73.50 when retaining the first and 11 most recent interactions, with the same demonstration and memory budgets. In a separate 30-task leaderboard comparison, RoboICL scored 50.64 versus 33.68 for the strongest published baseline, using zero demonstrations on Open and one elsewhere, with seven waived tasks scored zero.
 
+### [Spotter: Let the Embodied Model Lead, and the VLM Reflect for It](https://arxiv.org/abs/2609.36808v2)
+
+2026-09-29 · arXiv v2 · Score 79.93 · [231 GitHub stars](https://github.com/zqc3117/Spotter)
+
+A local screener can monitor a frozen robot policy while it runs. A VLM judge checks flagged windows, repairs confirmed failures with motion primitives, and checks the result after handing control back.
+
+Across 1,200 RoboCasa episodes per policy and configuration at a matched step budget, GPT-6 Astra with one retrieved demonstration raised Cosmos Policy success from 67.9% to 73.5% and π0.5 from 64.3% to 71.8%. In a separate 150-episode RoboTwin 2.0 Hard comparison, Spotter and a GPT-6 Astra-led baseline both reached 56%, with mean times of 72 s and 155 s per successful episode, respectively.
+
 ### [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778v1)
 
 2026-11-25 · arXiv v1 · Score 79.93 · [39 GitHub stars](https://github.com/google-research/x-as-policies)

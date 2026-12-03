@@ -120,6 +120,18 @@
     "score": 80.92
   },
   {
+    "title": "Spotter: Let the Embodied Model Lead, and the VLM Reflect for It",
+    "date": "2026-09-29",
+    "url": "https://arxiv.org/abs/2609.36808v2",
+    "version": "arXiv v2",
+    "insight": "A local screener can monitor a frozen robot policy while it runs. A VLM judge checks flagged windows, repairs confirmed failures with motion primitives, and checks the result after handing control back.",
+    "evidence": "Across 1,200 RoboCasa episodes per policy and configuration at a matched step budget, GPT-6 Astra with one retrieved demonstration raised Cosmos Policy success from 67.9% to 73.5% and π0.5 from 64.3% to 71.8%. In a separate 150-episode RoboTwin 2.0 Hard comparison, Spotter and a GPT-6 Astra-led baseline both reached 56%, with mean times of 72 s and 155 s per successful episode, respectively.",
+    "heatUrl": "https://github.com/zqc3117/Spotter",
+    "heat": 231,
+    "section": "Harness",
+    "score": 79.93
+  },
+  {
     "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
     "date": "2026-11-25",
     "url": "https://arxiv.org/abs/2611.34778v1",
