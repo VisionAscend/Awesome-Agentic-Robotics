@@ -76,6 +76,14 @@ The reconstructed workspace and executable policy share a task interface. Policy
 
 Tables 2 and 4: Across 18 Franka FR3 and Agilex Piper scenes, the v2 reconstruction configuration passed all visual checks, with mean depth MAE of 0.0808 m and SSIM of 0.7338. The system solved 10/18 tasks in simulation and transferred 8 of those, giving 8/18 hardware success and 80% paired transfer.
 
+### [SimVLA: Zero-Shot Sim-to-Real VLA Learning for Mobile Manipulation](https://arxiv.org/abs/2610.11248v1)
+
+2026-10-08 · v1 · Score 62.72 · [8 GitHub stars](https://github.com/kyounginbaik/SimVLA)
+
+SimVLA trains a pretrained vision-language backbone and action expert on synthetic demonstrations and question-answer pairs derived from simulator state. Post-training adds simulated policy rollouts to expose the model to states it encounters under its own control.
+
+Sections 4.2–4.4 and Figure 5 report 54.4% average subgoal completion on the physical Anubis evaluation, ahead of the π0.5 baseline fine-tuned on 50 real demonstrations per task. The 200-demo baseline led in the in-distribution mock kitchen. Appendix H, Table 17 reports full-task success of 26/60 in the pantry and 9/20 in a real home, versus 3/60 and 0/20 for the 200-demo baseline. The authors used hardware measurements for simulator calibration.
+
 ### [Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents](https://arxiv.org/abs/2607.19190v5)
 
 2026-07-21 · v5 · Score 62.50 · [98 GitHub stars](https://github.com/agentic-real2sim/agentic_real2sim)
@@ -108,6 +116,14 @@ Multi-view workspace scans and robot state enable automatic asset extraction and
 
 Tables I–III: In 15 physical trials per task, π0.5 fine-tuned on 1,000 simulated episodes achieved 73.3% for pouring, 80.0% for duck placement and 86.7% for laptop closing. With 150 teleoperated demonstrations the same tasks scored 73.3%, 86.7% and 86.7%. Combining both sources raised pouring success to 86.7%.
 
+### [Skill2Real: Agentic Skill Learning for Zero-Shot Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2610.02788v2)
+
+2026-10-02 · v2 · Score 48.93 · Stars unavailable
+
+Skill2Real uses privileged simulator feedback to build a library of local manipulation skills, then learns how to compose them into task programs. Both libraries transfer frozen through a shared robot API, with the physical backend providing perception, calibration, and low-level control.
+
+Table 1 and Appendix B.5 report 20 trials per task on four UR5e tasks. With the GPT-6 Astra Proposer and robot API held fixed, the full Sol-trained hierarchy completed 63/80 trials (78.75%), versus 45/80 with local skills alone and 22/80 with no learned skills. The four task rates were 95%, 85%, 85%, and 50%. Deployment used no real task demonstrations, policy fine-tuning, or skill updates.
+
 ### [ZeroBot: Learning from Scratch in Minutes with Generative Real2Sim](https://arxiv.org/abs/2609.34010v1)
 
 2026-09-27 · v1 · Score 48.04 · Stars unavailable
@@ -115,6 +131,14 @@ Tables I–III: In 15 physical trials per task, π0.5 fine-tuned on 1,000 simula
 Image-to-3D provides object meshes for parallel reinforcement learning, and a geometry-informed action space samples contact states to accelerate training without demonstrations or policy pretraining.
 
 Figures 5–6: ZeroBot reports 87% success and 119 seconds mean training time over six physical tasks covering grasping, pushing, articulation and multistage manipulation. The comparison used ten end-to-end repeats per task and method with a fresh generated mesh per repeat.
+
+### [Safe and Scalable Multi-Drone Payload Transport via CBF-based Reinforcement Learning with Zero-Shot Sim-to-Real Transfer](https://arxiv.org/abs/2607.20665v1)
+
+2026-07-22 · v1 · Score 47.34 · [6 GitHub stars](https://github.com/JY-HIM4U/DGPPO_MRTransport)
+
+A planar model retains how drones jointly translate and rotate a cable-suspended payload. Randomizing team size and cable stiffness in simulation lets one shared policy transfer to different team sizes on hardware.
+
+Section VI-B and Figure 3 report that three Crazyflie 2.1 drones reached the target pose in all 10 hardware scenarios. Teams of four, five, and six each tried two scenarios. The six-drone team completed the easy case and missed the target tolerance in the hard case even with fewer obstacles. Section VI-C and Figure 4 show teams of five and three delivering separate payloads without inter-group collisions in the reported demonstration. A central computer supported state estimation and provided local observations for each policy.
 
 ### [Video2Sim2Real: Full-Stack Autonomous Dexterous Skill Acquisition from a Single Human Video](https://arxiv.org/abs/2606.08828v1)
 
@@ -139,6 +163,14 @@ Tables IV–V and policy results: 343/390 simulated-success trajectories replaye
 Filtering synthetic demonstrations with fluid simulation and generating low-level actions in a compact latent space makes it possible to transfer smooth liquid transport to a physical arm. The high-level model predicts grasp and placement keyframes.
 
 Section V-C and Table II report 30 trials per policy with glass, plastic, and metal cups on a KUKA LBR iiwa 14 R820. The proposed policy trained on 1,200 synthetic episodes reached 73.33% success, compared with 50.00% for RVT-2 plus raw-action Diffusion Policy and 36.67% for pi0.5 fine-tuned on the full synthetic task dataset. On successful trials, maximum tilt was 3.96 degrees versus 5.88 and 10.56 degrees, respectively.
+
+### [Extending the Speed Limit of Quadrupedal Locomotion via Refined Actuator Modeling and Adaptive Command Scheduling](https://arxiv.org/abs/2609.13289v1)
+
+2026-09-09 · v1 · Score 44.82 · Stars unavailable
+
+The simulator models how high-speed voltage coupling and magnetic saturation constrain actuator torque. A two-stage reinforcement learning curriculum expands the speed range, while adaptive command scheduling samples targets near the robot’s current speed.
+
+Sections IV-C and IV-D and Figures 5–6 report 13.2 m/s on a treadmill and an RTK-measured outdoor peak of 11.65 m/s during a 100 m sprint in 11.67 s on concrete with the 36.5 kg BlackPanther2. The indoor setup used safety tethers that gave no assistance at peak speed. Table II’s 12.4 m/s result and component ablations come from MuJoCo evaluation.
 
 ### [Video2DoorTraversal: Push Door Traversal via Simulated Door Twins](https://arxiv.org/abs/2608.20251v1)
 

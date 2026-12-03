@@ -96,6 +96,18 @@
     "score": 65.5
   },
   {
+    "title": "SimVLA: Zero-Shot Sim-to-Real VLA Learning for Mobile Manipulation",
+    "date": "2026-10-08",
+    "url": "https://arxiv.org/abs/2610.11248v1",
+    "version": "v1",
+    "insight": "SimVLA trains a pretrained vision-language backbone and action expert on synthetic demonstrations and question-answer pairs derived from simulator state. Post-training adds simulated policy rollouts to expose the model to states it encounters under its own control.",
+    "evidence": "Sections 4.2–4.4 and Figure 5 report 54.4% average subgoal completion on the physical Anubis evaluation, ahead of the π0.5 baseline fine-tuned on 50 real demonstrations per task. The 200-demo baseline led in the in-distribution mock kitchen. Appendix H, Table 17 reports full-task success of 26/60 in the pantry and 9/20 in a real home, versus 3/60 and 0/20 for the 200-demo baseline. The authors used hardware measurements for simulator calibration.",
+    "heatUrl": "https://github.com/kyounginbaik/SimVLA",
+    "heat": 8,
+    "section": "Simulation",
+    "score": 62.72
+  },
+  {
     "title": "Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents",
     "date": "2026-07-21",
     "url": "https://arxiv.org/abs/2607.19190v5",
@@ -168,6 +180,18 @@
     "score": 51.07
   },
   {
+    "title": "Skill2Real: Agentic Skill Learning for Zero-Shot Sim-to-Real Robot Manipulation",
+    "date": "2026-10-02",
+    "url": "https://arxiv.org/abs/2610.02788v2",
+    "version": "v2",
+    "insight": "Skill2Real uses privileged simulator feedback to build a library of local manipulation skills, then learns how to compose them into task programs. Both libraries transfer frozen through a shared robot API, with the physical backend providing perception, calibration, and low-level control.",
+    "evidence": "Table 1 and Appendix B.5 report 20 trials per task on four UR5e tasks. With the GPT-6 Astra Proposer and robot API held fixed, the full Sol-trained hierarchy completed 63/80 trials (78.75%), versus 45/80 with local skills alone and 22/80 with no learned skills. The four task rates were 95%, 85%, 85%, and 50%. Deployment used no real task demonstrations, policy fine-tuning, or skill updates.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Simulation",
+    "score": 48.93
+  },
+  {
     "title": "ZeroBot: Learning from Scratch in Minutes with Generative Real2Sim",
     "date": "2026-09-27",
     "url": "https://arxiv.org/abs/2609.34010v1",
@@ -178,6 +202,18 @@
     "heat": null,
     "section": "Simulation",
     "score": 48.04
+  },
+  {
+    "title": "Safe and Scalable Multi-Drone Payload Transport via CBF-based Reinforcement Learning with Zero-Shot Sim-to-Real Transfer",
+    "date": "2026-07-22",
+    "url": "https://arxiv.org/abs/2607.20665v1",
+    "version": "v1",
+    "insight": "A planar model retains how drones jointly translate and rotate a cable-suspended payload. Randomizing team size and cable stiffness in simulation lets one shared policy transfer to different team sizes on hardware.",
+    "evidence": "Section VI-B and Figure 3 report that three Crazyflie 2.1 drones reached the target pose in all 10 hardware scenarios. Teams of four, five, and six each tried two scenarios. The six-drone team completed the easy case and missed the target tolerance in the hard case even with fewer obstacles. Section VI-C and Figure 4 show teams of five and three delivering separate payloads without inter-group collisions in the reported demonstration. A central computer supported state estimation and provided local observations for each policy.",
+    "heatUrl": "https://github.com/JY-HIM4U/DGPPO_MRTransport",
+    "heat": 6,
+    "section": "Simulation",
+    "score": 47.34
   },
   {
     "title": "Video2Sim2Real: Full-Stack Autonomous Dexterous Skill Acquisition from a Single Human Video",
@@ -226,6 +262,18 @@
     "heat": 0,
     "section": "RL",
     "score": 46.07
+  },
+  {
+    "title": "Extending the Speed Limit of Quadrupedal Locomotion via Refined Actuator Modeling and Adaptive Command Scheduling",
+    "date": "2026-09-09",
+    "url": "https://arxiv.org/abs/2609.13289v1",
+    "version": "v1",
+    "insight": "The simulator models how high-speed voltage coupling and magnetic saturation constrain actuator torque. A two-stage reinforcement learning curriculum expands the speed range, while adaptive command scheduling samples targets near the robot’s current speed.",
+    "evidence": "Sections IV-C and IV-D and Figures 5–6 report 13.2 m/s on a treadmill and an RTK-measured outdoor peak of 11.65 m/s during a 100 m sprint in 11.67 s on concrete with the 36.5 kg BlackPanther2. The indoor setup used safety tethers that gave no assistance at peak speed. Table II’s 12.4 m/s result and component ablations come from MuJoCo evaluation.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Simulation",
+    "score": 44.82
   },
   {
     "title": "Video2DoorTraversal: Push Door Traversal via Simulated Door Twins",
