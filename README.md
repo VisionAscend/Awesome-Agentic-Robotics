@@ -244,6 +244,14 @@ An agent refines real-scene twins with visual and execution feedback, varies the
 
 Table 1: Over 30 physical trials per task, world-based refinement achieved 100%, 100%, 93.3%, 70%, and 93.3% for peg, cup, gear, wipe, and cap tasks. The world-construction comparison shares an ACT initialization trained on 60 real demonstrations per task and the same residual-refinement procedure.
 
+### [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](https://arxiv.org/abs/2610.04432v3)
+
+2026-10-03 · arXiv v3 · Score 80.62 · [230 GitHub stars](https://github.com/AetherLabsAI/Video2World)
+
+A coding agent can reconstruct an executable simulator from video while still failing to reproduce the demonstrated interaction. Task success depends on how the reconstructed scene and submitted robot controls work together.
+
+Across 222 simulation reconstruction instances from 189 clips, Claude Fable 5.1 had a 93.1% Build Rate and 25.5% Task Success, macro-averaged over 39 task families. GPT-6 Astra had lower object-shape error than Fable (0.69 vs. 1.00 cm Chamfer distance) and achieved 10.7% Task Success. The source-assisted reference achieved 58.8% Task Success.
+
 ### [Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation](https://arxiv.org/abs/2611.39453v1)
 
 2026-11-29 · v1 · Score 78.58 · [27 GitHub stars](https://github.com/OrangeRangeAngeNge/Demo2Skill)

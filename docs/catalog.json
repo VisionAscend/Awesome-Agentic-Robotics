@@ -120,6 +120,18 @@
     "score": 80.92
   },
   {
+    "title": "Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos",
+    "date": "2026-10-03",
+    "url": "https://arxiv.org/abs/2610.04432v3",
+    "version": "arXiv v3",
+    "insight": "A coding agent can reconstruct an executable simulator from video while still failing to reproduce the demonstrated interaction. Task success depends on how the reconstructed scene and submitted robot controls work together.",
+    "evidence": "Across 222 simulation reconstruction instances from 189 clips, Claude Fable 5.1 had a 93.1% Build Rate and 25.5% Task Success, macro-averaged over 39 task families. GPT-6 Astra had lower object-shape error than Fable (0.69 vs. 1.00 cm Chamfer distance) and achieved 10.7% Task Success. The source-assisted reference achieved 58.8% Task Success.",
+    "heatUrl": "https://github.com/AetherLabsAI/Video2World",
+    "heat": 230,
+    "section": "Simulation",
+    "score": 80.62
+  },
+  {
     "title": "Spotter: Let the Embodied Model Lead, and the VLM Reflect for It",
     "date": "2026-09-29",
     "url": "https://arxiv.org/abs/2609.36808v2",
