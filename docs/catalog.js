@@ -103,10 +103,10 @@ function renderCard(entry) {
   const metrics = element("div", null, "card-links");
   if (entry.heat != null && entry.heat !== "") {
     const heat = numeric(entry.heat);
-    const label = `Heat ${heat == null ? entry.heat : numberFormat.format(heat)}`;
+    const label = `${heat == null ? entry.heat : numberFormat.format(heat)} GitHub stars`;
     metrics.append(link(entry.heatUrl, label) ?? element("span", label));
   } else {
-    const source = link(entry.heatUrl, "Heat source");
+    const source = link(entry.heatUrl, "Project repository");
     if (source) metrics.append(source);
   }
   if (numeric(entry.score) != null) metrics.append(element("span", `Score ${numberFormat.format(numeric(entry.score))}`));

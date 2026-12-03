@@ -48,6 +48,12 @@ summary { cursor: pointer; font-weight: 650; }
   .search { grid-column: 1 / -1; }
   .results { grid-template-columns: 1fr; }
 }
-@media (max-width: 24rem) {
-  .controls { grid-template-columns: 1fr; }
+@media (max-width: 48rem) {
+  .intro { padding-block: 1.5rem; gap: 1rem; }
+  .coverage { padding: .75rem 1rem; }
+  .coverage p { display: none; }
+  .coverage li { margin-top: .25rem; }
+  .coverage .track { display: none; }
+  main { padding-top: 1.5rem; }
+  .controls button { grid-column: 1 / -1; }
 }
