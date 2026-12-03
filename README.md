@@ -66,6 +66,14 @@ Astra selects end-effector targets from RGB and robot state while non-learned co
 
 Across 42 tasks at 50 episodes each, Astra recorded 472/2,100 full successes and led the September 10 snapshot of 40 public policies with a five-axis average of 28.97 Score and 22.48% success. DM0.5 scored 24.90 and 19.34% on those metrics. The language models received wiki-derived task recipes that the public policies did not receive in their leaderboard runs.
 
+### [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778v1)
+
+2026-11-25 · arXiv v1 · Score 79.93 · [39 GitHub stars](https://github.com/google-research/x-as-policies)
+
+VLM-written closed-loop code can add memory and steer frozen action policies through distribution shifts. After refinement on training episodes, the code can run without test-time VLM calls.
+
+After eight refinement rounds, Opus-authored Offline X-Harness scored 89.7% on RoboMME versus a 50.0% standalone rerun using the memory MME-VLA checkpoint. The harness had access to the target-marked sub-goal variant. On LIBERO-PRO, success rose from 58.6% to 95.4% across four shifts with the same π0.5 checkpoint. On standard LIBERO, it moved from 97.2% to 96.1%.
+
 ### [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016v1)
 
 2026-11-24 · arXiv v1 · Score 77.03 · [24 GitHub stars](https://github.com/aim-uofa/RoboHarness-RL)
