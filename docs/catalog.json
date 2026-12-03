@@ -108,6 +108,18 @@
     "score": 80.95
   },
   {
+    "title": "RoboICL: Embodied In-Context Learning with GPT-6 Astra",
+    "date": "2026-09-28",
+    "url": "https://arxiv.org/abs/2609.34261v1",
+    "version": "arXiv v1",
+    "insight": "Retaining observations, actions, and execution receipts at fixed points in the rollout gives a frozen VLM access to earlier task stages alongside the latest feedback.",
+    "evidence": "On four RoboDojo development tasks with five layouts each, anchored memory scored 80.25 mean progress versus 73.50 when retaining the first and 11 most recent interactions, with the same demonstration and memory budgets. In a separate 30-task leaderboard comparison, RoboICL scored 50.64 versus 33.68 for the strongest published baseline, using zero demonstrations on Open and one elsewhere, with seven waived tasks scored zero.",
+    "heatUrl": "https://github.com/Mosi-AI/RoboICL",
+    "heat": 283,
+    "section": "Harness",
+    "score": 80.92
+  },
+  {
     "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
     "date": "2026-11-25",
     "url": "https://arxiv.org/abs/2611.34778v1",

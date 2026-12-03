@@ -4,6 +4,14 @@
 
 A reading guide to how robots use vision-language models to act, how simulation transfers to hardware, and where reinforcement learning improves embodied policies.
 
+## Where to start
+
+| If you are asking… | Start here | What to look for |
+| --- | --- | --- |
+| How does a robot keep track of a target after it moves? | [Robo-Harness K1](https://arxiv.org/abs/2609.29389v2) | The tracking ablation isolates a narrower question than the comparison between the two complete interfaces. |
+| How can a video of a real door help a robot open it? | [Video2DoorTraversal](https://arxiv.org/abs/2608.20251v1) | Follow the door dimensions and handle pose into the simulator, then examine which skills transfer back to hardware. |
+| What happens when the scene changes while a policy is still computing? | [Real-time VLA policies](https://arxiv.org/abs/2609.18207v1) | Trace how the latest observation changes an action chunk and how the critic chooses which version the robot executes. |
+
 ## Reading the rankings
 
 Scope: first public release from 1 January through 3 December 2026. Each section ranks entries by a fixed score: up to 60 points for publication date (linear across the window) and up to 40 for verified project GitHub stars (logarithmic, capped at 1,000). Missing star counts contribute zero points. Stars measure repository attention and can favor established software. See the linked primary sources for experimental conditions.
@@ -65,6 +73,14 @@ Across 700 paired simulated instances under equal LLM-call budgets, GPT-6 Astra 
 Astra selects end-effector targets from RGB and robot state while non-learned code plans and executes joint motions. Its RoboDojo-Sim lead comes from Open and Generalization tasks, with only 4.00% success on Precision.
 
 Across 42 tasks at 50 episodes each, Astra recorded 472/2,100 full successes and led the September 10 snapshot of 40 public policies with a five-axis average of 28.97 Score and 22.48% success. DM0.5 scored 24.90 and 19.34% on those metrics. The language models received wiki-derived task recipes that the public policies did not receive in their leaderboard runs.
+
+### [RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261v1)
+
+2026-09-28 · arXiv v1 · Score 80.92 · [283 GitHub stars](https://github.com/Mosi-AI/RoboICL)
+
+Retaining observations, actions, and execution receipts at fixed points in the rollout gives a frozen VLM access to earlier task stages alongside the latest feedback.
+
+On four RoboDojo development tasks with five layouts each, anchored memory scored 80.25 mean progress versus 73.50 when retaining the first and 11 most recent interactions, with the same demonstration and memory budgets. In a separate 30-task leaderboard comparison, RoboICL scored 50.64 versus 33.68 for the strongest published baseline, using zero demonstrations on Open and one elsewhere, with seven waived tasks scored zero.
 
 ### [Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778v1)
 
