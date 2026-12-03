@@ -42,6 +42,14 @@ Stage scoring locates the main bottleneck at different points in the two tasks: 
 
 The 80 trials used a five-stage human rubric and alternated the models within each task. Fable 5 stopped at contact in 13 of 20 bowl trials, while Fable 5.1 brought the puzzle piece above the groove in 11 trials that still fell short of insertion.
 
+### [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016v1)
+
+2026-11-24 · arXiv v1 · Score 77.03 · [24 GitHub stars](https://github.com/aim-uofa/RoboHarness-RL)
+
+Multi-turn reinforcement learning after supervised imitation improved how Qwen3.5-9B used fixed robot tools, reducing ineffective repeat calls and increasing recovery after execution failures.
+
+Within LiteHarness on matched held-out episodes, SFT to SFT plus RL raised success from 78/250 to 110/250 on clean RoboTwin 2.0, from 66/250 to 95/250 on randomized RoboTwin, and from 462/800 to 586/800 on LIBERO-Pro. Ineffective repeat calls fell from 10.4% to 2.8% on clean RoboTwin. RoboTwin training used clean scenes only.
+
 ### [One agent, 84 robot tasks](https://robotworldai.github.io/blog/v1/)
 
 2026-10-04 · V1; updated 2026-11-27 · Score 72.89 · [58 GitHub stars](https://github.com/robotworldai/robotworld)
@@ -49,6 +57,14 @@ The 80 trials used a five-stage human rubric and alternated the models within ea
 RobotWorld’s trajectory examples show how execution feedback can lead an agent to change its next command and recover from a failed motion.
 
 In one simulated charger insertion, Astra repositioned the idle arm after a camera rotation was rejected, retried the rotation successfully, and later completed insertion. RobotWorld scored one selected episode per model and task with a hidden binary evaluator. Reasoning effort and non-action budgets varied across batches.
+
+### [JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009v1)
+
+2026-11-11 · arXiv v1 · Score 72.48 · [16 GitHub stars](https://github.com/ZefanW/JustRUA)
+
+With GPT-6 Astra fixed, retaining episode images and executing at most 20 control steps per motion improved RoboDojo scores. Predicted depth reduced empty grasps, and the final configuration combined pixel-to-3D code with a higher decision allowance.
+
+On 111 fixed RoboDojo episodes covering all 42 tasks, the official L3 harness scored 29.7, full history with the 20-step motion cap scored 38.0, and JustRUA scored 50.3. Adding RGB-predicted depth after compact gripper readings reduced empty grasps from 41 to 16 over the 42 first-round episodes. The 50.3 figure measures progress with partial credit on the study subset, and the official protocol uses 2,100 episodes.
 
 ### [Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation](https://arxiv.org/abs/2609.29389v2)
 

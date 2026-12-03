@@ -84,6 +84,18 @@
     "score": 78.58
   },
   {
+    "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+    "date": "2026-11-24",
+    "url": "https://arxiv.org/abs/2611.32016v1",
+    "version": "arXiv v1",
+    "insight": "Multi-turn reinforcement learning after supervised imitation improved how Qwen3.5-9B used fixed robot tools, reducing ineffective repeat calls and increasing recovery after execution failures.",
+    "evidence": "Within LiteHarness on matched held-out episodes, SFT to SFT plus RL raised success from 78/250 to 110/250 on clean RoboTwin 2.0, from 66/250 to 95/250 on randomized RoboTwin, and from 462/800 to 586/800 on LIBERO-Pro. Ineffective repeat calls fell from 10.4% to 2.8% on clean RoboTwin. RoboTwin training used clean scenes only.",
+    "heatUrl": "https://github.com/aim-uofa/RoboHarness-RL",
+    "heat": 24,
+    "section": "Harness",
+    "score": 77.03
+  },
+  {
     "title": "One agent, 84 robot tasks",
     "date": "2026-10-04",
     "url": "https://robotworldai.github.io/blog/v1/",
@@ -94,6 +106,18 @@
     "heat": 58,
     "section": "Harness",
     "score": 72.89
+  },
+  {
+    "title": "JustRUA: A Controlled Study of GPT-6 Robot-Use Agents",
+    "date": "2026-11-11",
+    "url": "https://arxiv.org/abs/2611.16009v1",
+    "version": "arXiv v1",
+    "insight": "With GPT-6 Astra fixed, retaining episode images and executing at most 20 control steps per motion improved RoboDojo scores. Predicted depth reduced empty grasps, and the final configuration combined pixel-to-3D code with a higher decision allowance.",
+    "evidence": "On 111 fixed RoboDojo episodes covering all 42 tasks, the official L3 harness scored 29.7, full history with the 20-step motion cap scored 38.0, and JustRUA scored 50.3. Adding RGB-predicted depth after compact gripper readings reduced empty grasps from 41 to 16 over the 42 first-round episodes. The 50.3 figure measures progress with partial credit on the study subset, and the official protocol uses 2,100 episodes.",
+    "heatUrl": "https://github.com/ZefanW/JustRUA",
+    "heat": 16,
+    "section": "Harness",
+    "score": 72.48
   },
   {
     "title": "DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library",
