@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse research on robotics harnesses, simulation, and reinforcement learning.">
+  <title>Awesome Agentic Robotics</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./catalog.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalogue">Skip to catalogue</a>
+  <header class="hero">
+    <div class="wrap intro">
+      <div>
+        <p class="eyebrow">Research catalogue</p>
+        <h1>Awesome<br>Agentic Robotics</h1>
+        <p class="subtitle">Research on agent harnesses, simulation, and reinforcement learning for robotics.</p>
+      </div>
+      <section class="coverage" aria-labelledby="coverage-title">
+        <h2 id="coverage-title">Catalogue coverage</h2>
+        <p>Entries by research area</p>
+        <ul id="coverage"></ul>
+      </section>
+    </div>
+  </header>
+  <main class="wrap" id="catalogue">
+    <h2>Explore research</h2>
+    <form class="controls" role="search">
+      <label class="search">Search catalogue
+        <input id="query" type="search" placeholder="Title, insight, or evidence">
+      </label>
+      <label>Research area
+        <select id="area">
+          <option value="">All areas</option>
+          <option value="Harness">Harness</option>
+          <option value="Simulation">Simulation</option>
+          <option value="RL">Reinforcement learning</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="score">Highest score</option>
+          <option value="date">Newest first</option>
+          <option value="heat">Highest heat</option>
+        </select>
+      </label>
+      <button type="reset">Clear filters</button>
+    </form>
+    <p id="status" role="status" aria-atomic="true">Loading catalogue…</p>
+    <noscript>Enable JavaScript to browse the catalogue.</noscript>
+    <ul class="results" id="results"></ul>
+  </main>
+</body>
+</html>
