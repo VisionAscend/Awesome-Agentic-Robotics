@@ -18,6 +18,14 @@ RobotWorld’s ball-catching example suggests that post-contact stabilization ca
 
 In the reported Franka trajectories, GPT-6 Astra moved the cup toward the interception but the ball bounced off the rim. GPT-6.2 Astra followed the ball through contact, braked and leveled the cup, and kept the ball inside through the verifier’s final check. This is a comparison of individual trajectories.
 
+### [GPT-6 Astra on robotic manipulation](https://openai.robocurve.org/gpt-6-astra/)
+
+2026-09-04 · Article; Inspect Robots 0.58.0 · Score 82.57 · [791 GitHub stars](https://github.com/robocurve/inspect-robots)
+
+The reported bowl-placement advantage did not carry over to precision insertion on the shared puzzle rig.
+
+Astra completed 19 of 20 physical YAM bowl trials versus 8 of 20 for Fable 5.1. Both completed 2 of 20 puzzle insertions. The bowl runs used different rigs and separate batches, and operators knew the model identities when grading.
+
 ### [Comparing Fable 5.1 to Fable 5 on robotic manipulation](https://anthropic.robocurve.org/fable-5.1/)
 
 2026-09-03 · Article; Inspect Robots 0.58.0 · Score 82.39 · [791 GitHub stars](https://github.com/robocurve/inspect-robots)
@@ -25,6 +33,14 @@ In the reported Franka trajectories, GPT-6 Astra moved the cup toward the interc
 Stage scoring locates the main bottleneck at different points in the two tasks: grasping the block and seating the puzzle piece.
 
 The 80 trials used a five-stage human rubric and alternated the models within each task. Fable 5 stopped at contact in 13 of 20 bowl trials, while Fable 5.1 brought the puzzle piece above the groove in 11 trials that still fell short of insertion.
+
+### [One agent, 84 robot tasks](https://robotworldai.github.io/blog/v1/)
+
+2026-10-04 · V1; updated 2026-11-27 · Score 72.89 · [58 GitHub stars](https://github.com/robotworldai/robotworld)
+
+RobotWorld’s trajectory examples show how execution feedback can lead an agent to change its next command and recover from a failed motion.
+
+In one simulated charger insertion, Astra repositioned the idle arm after a camera rotation was rejected, retried the rotation successfully, and later completed insertion. RobotWorld scored one selected episode per model and task with a hidden binary evaluator. Reasoning effort and non-action budgets varied across batches.
 
 ### [Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation](https://arxiv.org/abs/2609.29389v2)
 
@@ -65,6 +81,14 @@ On 50 paired RoboDojo starts across ten stratified tasks, Astra with π0.5 succe
 A shared wall-clock budget makes response latency part of the robot-control comparison because each faster turn can buy another chance to observe and correct.
 
 Across 160 blindly graded Pandroid rollouts at low effort, Astra completed 36% and Fable 5.1 completed 15% under a 20-minute or 96-turn cap. The authors observed faster turns from Astra and report that high effort lowered success for both models in a preliminary single-task test.
+
+### [Claude plays robotics](https://www.anthropic.com/research/claude-plays-robotics)
+
+2026-07-09 · Unversioned article · Score 33.75 · Stars unavailable
+
+A language-model supervisor can improve on a pretrained manipulation policy when that policy struggles, while overrides can reduce success on familiar tasks.
+
+On simulated LIBERO-40, MolmoAct assistance improved on direct end-effector control for every tested model, but standalone MolmoAct beat every supervised configuration. On three novel tasks with 12 seeds each, standalone MolmoAct completed none, while several supervised configurations recorded successes.
 
 ### [Tools for Your To Do List with Spot and Gemini Robotics](https://bostondynamics.com/blog/tools-for-your-to-do-list-with-spot-and-gemini-robotics/)
 

@@ -24,6 +24,18 @@
     "score": 83.07
   },
   {
+    "title": "GPT-6 Astra on robotic manipulation",
+    "date": "2026-09-04",
+    "url": "https://openai.robocurve.org/gpt-6-astra/",
+    "version": "Article; Inspect Robots 0.58.0",
+    "insight": "The reported bowl-placement advantage did not carry over to precision insertion on the shared puzzle rig.",
+    "evidence": "Astra completed 19 of 20 physical YAM bowl trials versus 8 of 20 for Fable 5.1. Both completed 2 of 20 puzzle insertions. The bowl runs used different rigs and separate batches, and operators knew the model identities when grading.",
+    "heatUrl": "https://github.com/robocurve/inspect-robots",
+    "heat": 791,
+    "section": "Harness",
+    "score": 82.57
+  },
+  {
     "title": "Comparing Fable 5.1 to Fable 5 on robotic manipulation",
     "date": "2026-09-03",
     "url": "https://anthropic.robocurve.org/fable-5.1/",
@@ -58,6 +70,18 @@
     "heat": 27,
     "section": "Simulation",
     "score": 78.58
+  },
+  {
+    "title": "One agent, 84 robot tasks",
+    "date": "2026-10-04",
+    "url": "https://robotworldai.github.io/blog/v1/",
+    "version": "V1; updated 2026-11-27",
+    "insight": "RobotWorld’s trajectory examples show how execution feedback can lead an agent to change its next command and recover from a failed motion.",
+    "evidence": "In one simulated charger insertion, Astra repositioned the idle arm after a camera rotation was rejected, retried the rotation successfully, and later completed insertion. RobotWorld scored one selected episode per model and task with a hidden binary evaluator. Reasoning effort and non-action budgets varied across batches.",
+    "heatUrl": "https://github.com/robotworldai/robotworld",
+    "heat": 58,
+    "section": "Harness",
+    "score": 72.89
   },
   {
     "title": "DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library",
@@ -370,6 +394,18 @@
     "heat": null,
     "section": "RL",
     "score": 34.82
+  },
+  {
+    "title": "Claude plays robotics",
+    "date": "2026-07-09",
+    "url": "https://www.anthropic.com/research/claude-plays-robotics",
+    "version": "Unversioned article",
+    "insight": "A language-model supervisor can improve on a pretrained manipulation policy when that policy struggles, while overrides can reduce success on familiar tasks.",
+    "evidence": "On simulated LIBERO-40, MolmoAct assistance improved on direct end-effector control for every tested model, but standalone MolmoAct beat every supervised configuration. On three novel tasks with 12 seeds each, standalone MolmoAct completed none, while several supervised configurations recorded successes.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Harness",
+    "score": 33.75
   },
   {
     "title": "RL-Augmented MPC for Non-Gaited Legged and Hybrid Locomotion",
