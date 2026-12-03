@@ -16,7 +16,7 @@ Scope: first public release from 1 January through 3 December 2026. Each section
 
 A shared workspace gives coding agents editable perception and control scripts above each robot’s joint-level interface. Pooling trajectories across robots and toolsets improved held-out manipulation scores.
 
-In the supervised fine-tuning ablation, pooling five sources spanning Panda, ARX X5 and R1 Pro (about 200 million tokens) raised RoboDojo score from 0.151 to 0.226 and RoboCasa365 success from 20% to 34% relative to single-split training. In separate final tests, RoboCoder-27B scored 43.27 on BEHAVIOR and 31.64 on RoboDojo, with 46% success on RoboCasa365.
+In the supervised fine-tuning ablation, pooling five sources spanning Panda, ARX X5 and R1 Pro (about 200 million tokens) raised the RoboDojo score from 0.151 to 0.226 and RoboCasa365 success from 20% to 34% relative to single-split training. In separate final tests, RoboCoder-27B scored 43.27 on BEHAVIOR and 31.64 on RoboDojo, with 46% success on RoboCasa365.
 
 ### [The frontier of robot use is moving](https://robotworldai.github.io/blog/v1.1/)
 
@@ -242,7 +242,7 @@ Tables III–IV: On a bimanual robot with Sharpa hands, open-loop replay succeed
 
 Real2Gym turns demonstrations into editable physics tasks, then distills simulation execution feedback into reusable code procedures and recovery strategies for physical execution.
 
-Table 3: With skill reuse, the system achieved 10/10 on each of four Franka tasks. GPT-6 Astra Medium achieved 10/10 on toasting bread and placing a cup in a microwave and 0/10 on mug hanging and plate shelving. The system without reuse achieved 18/40 total.
+Table 3: With skill reuse, the system achieved 10/10 on each of the four Franka tasks. GPT-6 Astra Medium achieved 10/10 on toasting bread and placing a cup in a microwave and 0/10 on mug hanging and plate shelving. The system without reuse achieved 18/40 total.
 
 ### [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479v2)
 
@@ -306,7 +306,7 @@ Table 1 and Appendix B.5 report 20 trials per task on four UR5e tasks. With the 
 
 Image-to-3D provides object meshes for parallel reinforcement learning, and a geometry-informed action space samples contact states to accelerate training without demonstrations or policy pretraining.
 
-Figures 5–6: ZeroBot reports 87% success and 119 seconds mean training time over six physical tasks covering grasping, pushing, articulation and multistage manipulation. The comparison used ten end-to-end repeats per task and method with a fresh generated mesh per repeat.
+Figures 5–6: ZeroBot reports 87% success and a mean training time of 119 seconds over six physical tasks covering grasping, pushing, articulation and multistage manipulation. The comparison used ten end-to-end repeats per task and method with a fresh generated mesh per repeat.
 
 ### [Safe and Scalable Multi-Drone Payload Transport via CBF-based Reinforcement Learning with Zero-Shot Sim-to-Real Transfer](https://arxiv.org/abs/2607.20665v1)
 
@@ -352,7 +352,7 @@ Sections IV-C and IV-D and Figures 5–6 report 13.2 m/s on a treadmill and an R
 
 2026-08-20 · v1 · Score 41.25 · Stars unavailable
 
-A single RGB video provides metric dimensions and handle placement for an articulated door twin. An agent refines skill parameters through simulator rollouts, then ArticuACT learns coordinated base, arm, and gripper control from randomized demonstrations and two depth views.
+A single RGB video provides metric dimensions and handle placement for an articulated door twin. An agent refines skill parameters through simulator rollouts. ArticuACT then learns coordinated base, arm, and gripper control from randomized demonstrations and two depth views.
 
 Table V and Section IV-E: The wheel-legged robot completed 169/175 traversals (96.57%) across five physical doors versus 115/175 (65.71%) for vanilla ACT. A policy trained on one reconstructed door completed 85/105 trials (80.95%) across three structurally similar unseen doors without further training.
 
@@ -410,7 +410,7 @@ Table I, four physical robot tasks with 30 evaluation trials each and online tra
 
 2026-10-16 · 2610.23203v2 · Score 75.60 · [64 GitHub stars](https://github.com/simplevln/SimpleVLN)
 
-Train a native VLM with demonstrations and DAgger, then apply RL on synthesized navigation episodes using fixed-budget visual memory and action chunks.
+The authors train a native VLM with demonstrations and DAgger, then apply RL on synthesized navigation episodes using fixed-budget visual memory and action chunks.
 
 Table 1, Qwen3.5-9B on val-unseen: RL raises success from 69.2% to 76.7% on R2R-CE and from 64.0% to 80.1% on RxR-CE.
 
