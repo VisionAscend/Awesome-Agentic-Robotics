@@ -26,6 +26,14 @@ The reported bowl-placement advantage did not carry over to precision insertion 
 
 Astra completed 19 of 20 physical YAM bowl trials versus 8 of 20 for Fable 5.1. Both completed 2 of 20 puzzle insertions. The bowl runs used different rigs and separate batches, and operators knew the model identities when grading.
 
+### [Show-Harness: Just a VLM Agent Can Play Robots](https://arxiv.org/abs/2609.10522v1)
+
+2026-09-09 · arXiv v1 · Score 82.44 · [662 GitHub stars](https://github.com/showlab/Show-Harness)
+
+An embodiment-specific interpreter lets a VLM keep the same action vocabulary when the robot needs finer motion.
+
+On block stacking and peg insertion, reducing the translation step from 2 cm to 1 cm at test time raised fine-tuned Qwen3.5-2B success from 40% to 65% without retraining. Zero-shot Gemini 3.1 Pro improved from 60% to 80% in Figure 6, while §5.3.1 reports 82%.
+
 ### [Comparing Fable 5.1 to Fable 5 on robotic manipulation](https://anthropic.robocurve.org/fable-5.1/)
 
 2026-09-03 · Article; Inspect Robots 0.58.0 · Score 82.39 · [791 GitHub stars](https://github.com/robocurve/inspect-robots)
@@ -97,6 +105,14 @@ On simulated LIBERO-40, MolmoAct assistance improved on direct end-effector cont
 A small set of tools turns camera observations and robot state into feedback the VLM can use. Camera-selection guidance and meaningful failure messages let the model adapt the next action.
 
 Spot engineers Issac Ross and Nikhil Devraj describe a residential cleanup demo in which Spot took images, identified shoes, and used navigation and manipulation tools. The process diagram shows a conversation manager, tool interface, five tools, and the public Spot SDK APIs. The post describes tool responses such as a gripper already holding an object and reports no aggregate success rate.
+
+### [PLanAR: Planning-Language-Grounded Agentic Reasoning for Robot Manipulation](https://arxiv.org/abs/2602.01662v4)
+
+2026-02-02 · arXiv v4 · Score 5.71 · Stars unavailable
+
+Checking expected symbolic effects after each action lets PLanAR detect a failed grasp and replan from the observed state.
+
+In the Franka fruit-sorting ablation, a human removed the second grasped fruit. PLanAR detected the failed grasp and completed the task after replanning. Both open-loop baselines continued after the fruit was removed. A separate action-checker evaluation used 61 verification instances across seven scenes and five tasks, with three trials per model.
 
 ## Simulation
 

@@ -36,6 +36,18 @@
     "score": 82.57
   },
   {
+    "title": "Show-Harness: Just a VLM Agent Can Play Robots",
+    "date": "2026-09-09",
+    "url": "https://arxiv.org/abs/2609.10522v1",
+    "version": "arXiv v1",
+    "insight": "An embodiment-specific interpreter lets a VLM keep the same action vocabulary when the robot needs finer motion.",
+    "evidence": "On block stacking and peg insertion, reducing the translation step from 2 cm to 1 cm at test time raised fine-tuned Qwen3.5-2B success from 40% to 65% without retraining. Zero-shot Gemini 3.1 Pro improved from 60% to 80% in Figure 6, while §5.3.1 reports 82%.",
+    "heatUrl": "https://github.com/showlab/Show-Harness",
+    "heat": 662,
+    "section": "Harness",
+    "score": 82.44
+  },
+  {
     "title": "Comparing Fable 5.1 to Fable 5 on robotic manipulation",
     "date": "2026-09-03",
     "url": "https://anthropic.robocurve.org/fable-5.1/",
@@ -514,5 +526,17 @@
     "heat": null,
     "section": "RL",
     "score": 15.89
+  },
+  {
+    "title": "PLanAR: Planning-Language-Grounded Agentic Reasoning for Robot Manipulation",
+    "date": "2026-02-02",
+    "url": "https://arxiv.org/abs/2602.01662v4",
+    "version": "arXiv v4",
+    "insight": "Checking expected symbolic effects after each action lets PLanAR detect a failed grasp and replan from the observed state.",
+    "evidence": "In the Franka fruit-sorting ablation, a human removed the second grasped fruit. PLanAR detected the failed grasp and completed the task after replanning. Both open-loop baselines continued after the fruit was removed. A separate action-checker evaluation used 61 verification instances across seven scenes and five tasks, with three trials per model.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Harness",
+    "score": 5.71
   }
 ]
