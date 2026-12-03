@@ -108,6 +108,18 @@
     "score": 77.03
   },
   {
+    "title": "Are Frontier VLM Agents Ready to Be Robot Generalists? An Empirical Study with the Embodied Agent Arena",
+    "date": "2026-10-01",
+    "url": "https://arxiv.org/abs/2610.00854v3",
+    "version": "arXiv v3",
+    "insight": "A source-native harness can track code execution, ordered subgoals, and verified task completion independently. Resuming code execution can leave the physical prerequisite for the next action unmet.",
+    "evidence": "Across 100 CALVIN episodes, 65 had a code-execution error. Of those 65, 62 later ran code without error and three subsequently passed the native verifier for all five ordered goals. Across all episodes, 60 reached the first goal, 18 reached the fourth, and nine finished the sequence. The ten models ran the same assigned sequences with observation schedules and budgets that varied by evaluation batch.",
+    "heatUrl": "https://github.com/embodied-agent-arena/embodied-agent-arena",
+    "heat": 119,
+    "section": "Harness",
+    "score": 76.47
+  },
+  {
     "title": "SimpleVLN: Towards Simple and Frontier Vision-Language Navigation",
     "date": "2026-10-16",
     "url": "https://arxiv.org/abs/2610.23203v2",

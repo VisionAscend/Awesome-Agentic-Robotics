@@ -50,6 +50,14 @@ Multi-turn reinforcement learning after supervised imitation improved how Qwen3.
 
 Within LiteHarness on matched held-out episodes, SFT to SFT plus RL raised success from 78/250 to 110/250 on clean RoboTwin 2.0, from 66/250 to 95/250 on randomized RoboTwin, and from 462/800 to 586/800 on LIBERO-Pro. Ineffective repeat calls fell from 10.4% to 2.8% on clean RoboTwin. RoboTwin training used clean scenes only.
 
+### [Are Frontier VLM Agents Ready to Be Robot Generalists? An Empirical Study with the Embodied Agent Arena](https://arxiv.org/abs/2610.00854v3)
+
+2026-10-01 · arXiv v3 · Score 76.47 · [119 GitHub stars](https://github.com/embodied-agent-arena/embodied-agent-arena)
+
+A source-native harness can track code execution, ordered subgoals, and verified task completion independently. Resuming code execution can leave the physical prerequisite for the next action unmet.
+
+Across 100 CALVIN episodes, 65 had a code-execution error. Of those 65, 62 later ran code without error and three subsequently passed the native verifier for all five ordered goals. Across all episodes, 60 reached the first goal, 18 reached the fourth, and nine finished the sequence. The ten models ran the same assigned sequences with observation schedules and budgets that varied by evaluation batch.
+
 ### [RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409v1)
 
 2026-10-07 · arXiv v1 · Score 73.43 · [58 GitHub stars](https://github.com/robotworldai/robotworld)
