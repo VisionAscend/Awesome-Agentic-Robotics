@@ -26,6 +26,14 @@ Stage scoring locates the main bottleneck at different points in the two tasks: 
 
 The 80 trials used a five-stage human rubric and alternated the models within each task. Fable 5 stopped at contact in 13 of 20 bowl trials, while Fable 5.1 brought the puzzle piece above the groove in 11 trials that still fell short of insertion.
 
+### [Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation](https://arxiv.org/abs/2609.29389v2)
+
+2026-09-24 · arXiv v2 · Score 67.38 · [30 GitHub stars](https://github.com/Robo-Harness/k1)
+
+Automatically refreshing depth-backed visual anchors after each move keeps spatial measurements available for the next correction.
+
+On 30 matched LIBERO-PRO episodes with Gemini 3.7 Flash, removing cross-frame tracking reduced success from 21/30 to 12/30. The agent issued zero explicit tracking requests in the analyzed runs. In a separate 60-case comparison of the complete interfaces, K1 raised Gemini from 10/60 to 43/60 and GPT-6 Astra from 38/60 to 56/60.
+
 ### [ArbiterVLN: Bounded Test-Time Arbitration for Vision-and-Language Navigation](https://arxiv.org/abs/2612.01567v1)
 
 2026-12-01 · v1 · Score 66.00 · [2 GitHub stars](https://github.com/HYW1083/ArbiterVLN)
@@ -41,6 +49,14 @@ Sections 3–4 and Tables 1–2: across three frozen policies and two VLN-CE val
 Stream robot observations to a VLM while skills execute. The VLM selects tools, tracks progress, and can use video evidence to decide whether to advance or retry.
 
 Steven Hansen and Peng Xu describe physical Spot fetching popcorn through its navigation and manipulator APIs. Their physical-agent chart reports 60.0% success when controlling a real-robot VLA versus 48.6% for ER 1.6. Separate video evaluations report 57.4% progress classification accuracy and 91.3% moment-finding accuracy with 0.96 s mean absolute distance.
+
+### [Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies](https://arxiv.org/abs/2609.38537v1)
+
+2026-09-29 · arXiv v1 · Score 48.39 · Stars unavailable
+
+Astra can correct targets and prepare contact while leaving most bimanual motion to a learned policy. Reviewing every proposal still carries an inference cost.
+
+On 50 paired RoboDojo starts across ten stratified tasks, Astra with π0.5 succeeded on 24 starts and Astra Direct on 13. π0.5 supplied 36,576 of 42,750 executed hybrid control steps (85.6%). Hybrid used 624.8 million recorded tokens across those runs, including cached input, versus 1,132.3 million for Direct.
 
 ### [Benchmarking Frontier LLMs on Robots](https://pantograph.com/journal/vlm-harness)
 

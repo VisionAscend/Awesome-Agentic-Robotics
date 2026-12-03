@@ -96,6 +96,18 @@
     "score": 68.46
   },
   {
+    "title": "Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation",
+    "date": "2026-09-24",
+    "url": "https://arxiv.org/abs/2609.29389v2",
+    "version": "arXiv v2",
+    "insight": "Automatically refreshing depth-backed visual anchors after each move keeps spatial measurements available for the next correction.",
+    "evidence": "On 30 matched LIBERO-PRO episodes with Gemini 3.7 Flash, removing cross-frame tracking reduced success from 21/30 to 12/30. The agent issued zero explicit tracking requests in the analyzed runs. In a separate 60-case comparison of the complete interfaces, K1 raised Gemini from 10/60 to 43/60 and GPT-6 Astra from 38/60 to 56/60.",
+    "heatUrl": "https://github.com/Robo-Harness/k1",
+    "heat": 30,
+    "section": "Harness",
+    "score": 67.38
+  },
+  {
     "title": "ArbiterVLN: Bounded Test-Time Arbitration for Vision-and-Language Navigation",
     "date": "2026-12-01",
     "url": "https://arxiv.org/abs/2612.01567v1",
@@ -214,6 +226,18 @@
     "heat": null,
     "section": "Simulation",
     "score": 48.93
+  },
+  {
+    "title": "Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies",
+    "date": "2026-09-29",
+    "url": "https://arxiv.org/abs/2609.38537v1",
+    "version": "arXiv v1",
+    "insight": "Astra can correct targets and prepare contact while leaving most bimanual motion to a learned policy. Reviewing every proposal still carries an inference cost.",
+    "evidence": "On 50 paired RoboDojo starts across ten stratified tasks, Astra with π0.5 succeeded on 24 starts and Astra Direct on 13. π0.5 supplied 36,576 of 42,750 executed hybrid control steps (85.6%). Hybrid used 624.8 million recorded tokens across those runs, including cached input, versus 1,132.3 million for Direct.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Harness",
+    "score": 48.39
   },
   {
     "title": "ZeroBot: Learning from Scratch in Minutes with Generative Real2Sim",
