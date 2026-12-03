@@ -106,6 +106,22 @@ Stream robot observations to a VLM while skills execute. The VLM selects tools, 
 
 Steven Hansen and Peng Xu describe physical Spot fetching popcorn through its navigation and manipulator APIs. Their physical-agent chart reports 60.0% success when controlling a real-robot VLA versus 48.6% for ER 1.6. Separate video evaluations report 57.4% progress classification accuracy and 91.3% moment-finding accuracy with 0.96 s mean absolute distance.
 
+### [Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846v2)
+
+2026-11-30 · arXiv v2 · Score 59.46 · Stars unavailable
+
+A stage takeover test exposed where a learned visuomotor skill was sufficient and where insertion needed explicit metric localization.
+
+The charger probe passed 28/28 episodes with the privileged teacher throughout, 20/28 with the student on grasp, carry, and handover, and 0/28 with the student on alignment and insertion. The built harness averaged 69.0% across eight RoboDojo tasks versus 38.5% for the best November 2 leaderboard entry per task. Physical transfer without real demonstrations scored 9/10 for the charger, 9/10 for the key, and 5/10 for the egg holder.
+
+### [HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness](https://arxiv.org/abs/2611.08039v1)
+
+2026-11-05 · arXiv v1 · Score 55.00 · Stars unavailable
+
+On HITCH’s benchmark subsets, querying depth at VLM-selected pixels mattered most when the task required precise grasps.
+
+Without task-specific trajectories, the base-task-trained model scored 51.1% on six SIMPLE tasks and 42.5% on four HumanoidArena tasks. Removing the 3D query from training and inference reduced those scores to 2.8% and 27.5%, respectively. The evaluations used rewritten instructions and extended simulated time budgets.
+
 ### [Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies](https://arxiv.org/abs/2609.38537v1)
 
 2026-09-29 · arXiv v1 · Score 48.39 · Stars unavailable

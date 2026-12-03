@@ -276,6 +276,18 @@
     "score": 62.5
   },
   {
+    "title": "Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+    "date": "2026-11-30",
+    "url": "https://arxiv.org/abs/2611.41846v2",
+    "version": "arXiv v2",
+    "insight": "A stage takeover test exposed where a learned visuomotor skill was sufficient and where insertion needed explicit metric localization.",
+    "evidence": "The charger probe passed 28/28 episodes with the privileged teacher throughout, 20/28 with the student on grasp, carry, and handover, and 0/28 with the student on alignment and insertion. The built harness averaged 69.0% across eight RoboDojo tasks versus 38.5% for the best November 2 leaderboard entry per task. Physical transfer without real demonstrations scored 9/10 for the charger, 9/10 for the key, and 5/10 for the egg holder.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Harness",
+    "score": 59.46
+  },
+  {
     "title": "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models",
     "date": "2026-11-29",
     "url": "https://arxiv.org/abs/2611.39685v1",
@@ -310,6 +322,18 @@
     "heat": null,
     "section": "Simulation",
     "score": 56.43
+  },
+  {
+    "title": "HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness",
+    "date": "2026-11-05",
+    "url": "https://arxiv.org/abs/2611.08039v1",
+    "version": "arXiv v1",
+    "insight": "On HITCH’s benchmark subsets, querying depth at VLM-selected pixels mattered most when the task required precise grasps.",
+    "evidence": "Without task-specific trajectories, the base-task-trained model scored 51.1% on six SIMPLE tasks and 42.5% on four HumanoidArena tasks. Removing the 3D query from training and inference reduced those scores to 2.8% and 27.5%, respectively. The evaluations used rewritten instructions and extended simulated time budgets.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Harness",
+    "score": 55.0
   },
   {
     "title": "RM-VLM: From Natural-Language Task Descriptions to Vision-Grounded Reward Machines",
