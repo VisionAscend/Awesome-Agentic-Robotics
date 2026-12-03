@@ -78,7 +78,7 @@ Across 42 tasks at 50 episodes each, Astra recorded 472/2,100 full successes and
 
 2026-09-28 · arXiv v1 · Score 80.92 · [283 GitHub stars](https://github.com/Mosi-AI/RoboICL)
 
-Retaining observations, actions, and execution receipts at fixed points in the rollout gives a frozen VLM access to earlier task stages alongside the latest feedback.
+Retaining observations, actions, and execution receipts at fixed rollout points gives a frozen VLM access to earlier task stages alongside the latest feedback.
 
 On four RoboDojo development tasks with five layouts each, anchored memory scored 80.25 mean progress versus 73.50 when retaining the first and 11 most recent interactions, with the same demonstration and memory budgets. In a separate 30-task leaderboard comparison, RoboICL scored 50.64 versus 33.68 for the strongest published baseline, using zero demonstrations on Open and one elsewhere, with seven waived tasks scored zero.
 
@@ -86,7 +86,7 @@ On four RoboDojo development tasks with five layouts each, anchored memory score
 
 2026-09-29 · arXiv v2 · Score 79.93 · [231 GitHub stars](https://github.com/zqc3117/Spotter)
 
-A local screener can monitor a frozen robot policy while it runs. A VLM judge checks flagged windows, repairs confirmed failures with motion primitives, and checks the result after handing control back.
+A local screener can monitor a frozen robot policy while it runs. A VLM judge checks flagged windows, repairs confirmed failures with motion primitives, and evaluates the result after returning control.
 
 Across 1,200 RoboCasa episodes per policy and configuration at a matched step budget, GPT-6 Astra with one retrieved demonstration raised Cosmos Policy success from 67.9% to 73.5% and π0.5 from 64.3% to 71.8%. In a separate 150-episode RoboTwin 2.0 Hard comparison, Spotter and a GPT-6 Astra-led baseline both reached 56%, with mean times of 72 s and 155 s per successful episode, respectively.
 
