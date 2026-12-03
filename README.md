@@ -10,6 +10,14 @@ Scope: first public release from 1 January through 3 December 2026. Each section
 
 ## Harness
 
+### [RoboHarness: Minimal Coding Harness, General Robot Agents](https://arxiv.org/abs/2610.14018v3)
+
+2026-09-29 · arXiv v3 · Score 84.98 · [554 GitHub stars](https://github.com/BinceQu/RoboHarness)
+
+A shared workspace gives coding agents editable perception and control scripts above each robot’s joint-level interface. Pooling trajectories across robots and toolsets improved held-out manipulation scores.
+
+In the supervised fine-tuning ablation, pooling five sources spanning Panda, ARX X5 and R1 Pro (about 200 million tokens) raised RoboDojo score from 0.151 to 0.226 and RoboCasa365 success from 20% to 34% relative to single-split training. In separate final tests, RoboCoder-27B scored 43.27 on BEHAVIOR and 31.64 on RoboDojo, with 46% success on RoboCasa365.
+
 ### [The frontier of robot use is moving](https://robotworldai.github.io/blog/v1.1/)
 
 2026-11-30 · RobotWorld Blog V1.1 · Score 83.07 · [58 GitHub stars](https://github.com/robotworldai/robotworld)
@@ -42,6 +50,22 @@ Stage scoring locates the main bottleneck at different points in the two tasks: 
 
 The 80 trials used a five-stage human rubric and alternated the models within each task. Fable 5 stopped at contact in 13 of 20 bowl trials, while Fable 5.1 brought the puzzle piece above the groove in 11 trials that still fell short of insertion.
 
+### [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939v2)
+
+2026-10-01 · arXiv v2 · Score 82.29 · [327 GitHub stars](https://github.com/DAGroup-PKU/PyRUA-Lean)
+
+A persistent Python runtime lets the planner compose robot primitives, check outcomes, and retry within one model turn. It returns only the feedback the cell requests.
+
+Across 700 paired simulated instances under equal LLM-call budgets, GPT-6 Astra with the same underlying primitives achieved 71.7% success through Python cells versus 63.1% through RPent tool calling. On instances both agents solved, mean calls fell from 17.0 to 8.7 and mean input tokens from 788k to 276k. GRPO on 45 LIBERO-PRO instances lifted Qwen3.5-4B from 18.8% to 44.1% on 655 unseen instances, compared with 29.2% for the untrained Qwen3.5-27B under the same evaluation protocol.
+
+### [An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond](https://arxiv.org/abs/2609.24170v2)
+
+2026-09-21 · arXiv v2 · Score 80.95 · [353 GitHub stars](https://github.com/RoboProbe/RoboProbe)
+
+Astra selects end-effector targets from RGB and robot state while non-learned code plans and executes joint motions. Its RoboDojo-Sim lead comes from Open and Generalization tasks, with only 4.00% success on Precision.
+
+Across 42 tasks at 50 episodes each, Astra recorded 472/2,100 full successes and led the September 10 snapshot of 40 public policies with a five-axis average of 28.97 Score and 22.48% success. DM0.5 scored 24.90 and 19.34% on those metrics. The language models received wiki-derived task recipes that the public policies did not receive in their leaderboard runs.
+
 ### [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016v1)
 
 2026-11-24 · arXiv v1 · Score 77.03 · [24 GitHub stars](https://github.com/aim-uofa/RoboHarness-RL)
@@ -57,6 +81,22 @@ Within LiteHarness on matched held-out episodes, SFT to SFT plus RL raised succe
 A source-native harness can track code execution, ordered subgoals, and verified task completion independently. Resuming code execution can leave the physical prerequisite for the next action unmet.
 
 Across 100 CALVIN episodes, 65 had a code-execution error. Of those 65, 62 later ran code without error and three subsequently passed the native verifier for all five ordered goals. Across all episodes, 60 reached the first goal, 18 reached the fourth, and nine finished the sequence. The ten models ran the same assigned sequences with observation schedules and budgets that varied by evaluation batch.
+
+### [MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation](https://arxiv.org/abs/2609.38078v1)
+
+2026-09-29 · arXiv v1 · Score 76.30 · [123 GitHub stars](https://github.com/Motor-Mind/MotorMind-Code)
+
+A VLM proposes short batches of Cartesian and gripper commands for a deterministic controller. A concurrent monitor can cancel queued commands at the next action boundary, and fresh observations and measured robot state guide verification, retries, and replanning.
+
+On LIBERO-PRO, Qwen3.8-Flash-Next MotorMind achieved 66.7% success across 60 base episodes and 53.8% across 240 perturbed episodes, versus 13.3% and 19.2% for CaP-X, the strongest evaluated zero-shot baseline. Removing replanning reduced base success to 36.7% in the component ablation. On the physical xArm6, MotorMind completed 114/120 placements across direct instructions and human disturbance.
+
+### [Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation](https://arxiv.org/abs/2611.29377v1)
+
+2026-11-22 · arXiv v1 · Score 73.71 · [14 GitHub stars](https://github.com/NTUMARS/ContactHarness)
+
+Task prompts guide a frozen VLM to interpret visual, force, and available tactile cues between moves. Impedance control and force limits regulate contact during each move.
+
+Across six MuJoCo tasks with ten shared starts each, GPT-6 Astra with Contact Harness succeeded on 58/60 (96.7%), versus 41/60 (68.3%) for fine-tuned ForceVLA. In four contact-task ablations with force criteria, success was 38/40 with the full system, 33/40 with wrench readings hidden from the agent, 17/40 without textual skills, and 25/40 without compliant execution or force limits. On real robots, Astra fully seated 136/150 Rokae connectors across 15 types and completed 40/40 wiping, writing, peeling, and pivoting trials across Rokae and Franka.
 
 ### [RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409v1)
 

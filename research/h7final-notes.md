@@ -1,0 +1,9 @@
+# Harness full-text audit for index 7
+
+## 7 · MotorMind
+
+I read all 29 pages of the official arXiv v1 PDF with `pdftotext`, including the references and Appendices A–G on related work, the diagnostic, implementation, simulation baselines, adaptive tasks, execution budgets, and error analysis. The JSON preserves the catalog date, version, and GitHub metadata from `harness.json`. [Versioned primary text](https://arxiv.org/pdf/2609.38078v1)
+
+Sections 3.2–3.4 and Appendix C describe the short batches of parameterized translations, rotations, and gripper commands. The controller validates and executes commands and reports measured outcomes. The monitor can request a stop at the next action boundary, discarding pending commands. Updated images and measured state inform whether the system advances, retries, or replans. Planning and verification can use the latest completed memory note while the next note is being written. Figure 6 reports 36.7% success without replanning and 60.0% without the verifier, compared with 66.7% for the full system. The figure contains no monitor-only ablation, so the headline success comparison does not isolate the effect of concurrent monitoring. [Versioned primary text](https://arxiv.org/pdf/2609.38078v1)
+
+Table 3 confirms the simulation percentages for MotorMind and CaP-X, and Appendix G labels the corresponding sets as 60 base and 240 perturbed episodes. Appendix D.1 also describes a four-family configuration matrix that conflicts with the three families named in Section 4.1 and Table 3. The JSON uses the rollout counts explicitly tied to Table 3 in Appendix G. Section 5 and Table 5 give ten physical trials per object–destination pair per setting. The cells sum to 59/60 direct placements and 55/60 with human perturbation, or 114/120 pooled. The four semantic-understanding tasks were evaluated separately at five trials each. [Versioned primary text](https://arxiv.org/pdf/2609.38078v1)
