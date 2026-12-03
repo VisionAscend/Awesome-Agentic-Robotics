@@ -50,6 +50,14 @@ Multi-turn reinforcement learning after supervised imitation improved how Qwen3.
 
 Within LiteHarness on matched held-out episodes, SFT to SFT plus RL raised success from 78/250 to 110/250 on clean RoboTwin 2.0, from 66/250 to 95/250 on randomized RoboTwin, and from 462/800 to 586/800 on LIBERO-Pro. Ineffective repeat calls fell from 10.4% to 2.8% on clean RoboTwin. RoboTwin training used clean scenes only.
 
+### [RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409v1)
+
+2026-10-07 · arXiv v1 · Score 73.43 · [58 GitHub stars](https://github.com/robotworldai/robotworld)
+
+The harness bounds physical execution and non-action interactions separately, so agents can exhaust the interaction budget even when they have control steps left.
+
+With environment-side code control disabled, five models had one scored episode on each of 84 simulated tasks. Astra solved 16/84 and Opus 5.5 solved 13/84. At least one model solved 21/84. In ordered stacking, Opus 5.5 reached the 30-event non-action limit at control step 313 and scored a failure. Its historical run continued and completed the stack at step 602.
+
 ### [One agent, 84 robot tasks](https://robotworldai.github.io/blog/v1/)
 
 2026-10-04 · V1; updated 2026-11-27 · Score 72.89 · [58 GitHub stars](https://github.com/robotworldai/robotworld)
@@ -318,6 +326,38 @@ A Qwen3-VL-4B policy predicts affordance and object points alongside quantized m
 
 Online RL Post-training and Tables III–V: monocular R2R/RxR SR/SPL were 68.5/62.8 and 73.6/64.5; HM3D v2 ObjectNav was 77.2/41.5. Table X reports R2R 59.5/55.8 without pointing supervision. That ablation isolates pointing supervision; the headline results describe the complete pipeline.
 
+### [Reinforcement Learning for Real-Time Vision-Language-Action Policies](https://arxiv.org/abs/2609.18207v1)
+
+2026-09-16 · 2609.18207v1 · Score 77.53 · [228 GitHub stars](https://github.com/pd-perry/expo-ft)
+
+Generate candidate action chunks with a slower VLA, edit them using the newest observation, and use a critic to choose among the original and edited candidates.
+
+Table I, four physical robot tasks with 30 evaluation trials each and online training capped at 10 minutes: mean success was 29/30 for Real-Time EXPO-FT, 25/30 for EXPO-FT with real-time chunking, and 12.5/30 for SFT.
+
+### [SimpleVLN: Towards Simple and Frontier Vision-Language Navigation](https://arxiv.org/abs/2610.23203v2)
+
+2026-10-16 · 2610.23203v2 · Score 75.60 · [64 GitHub stars](https://github.com/simplevln/SimpleVLN)
+
+Train a native VLM with demonstrations and DAgger, then apply RL on synthesized navigation episodes using fixed-budget visual memory and action chunks.
+
+Table 1, Qwen3.5-9B on val-unseen: RL raises success from 69.2% to 76.7% on R2R-CE and from 64.0% to 80.1% on RxR-CE.
+
+### [ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing](https://arxiv.org/abs/2611.41252v1)
+
+2026-11-30 · 2611.41252v1 · Score 63.48 · [1 GitHub stars](https://github.com/zhaChang2/ReCal-VLA)
+
+Replay held-out environment actions in a world model. Paired advantages from replay determine the weight of imagined experience in GRPO and how much environment data to collect next.
+
+Table 5, physical cloth folding after 10 rounds: ReCal-VLA reached 84% success with 44 robot training episodes. Fixed Hybrid reached 84% with 80, and robot-only RL reached 86% with 160. There was one run per setting with 50 evaluation episodes.
+
+### [Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2611.39685v1)
+
+2026-11-29 · 2611.39685v1 · Score 59.29 · Stars unavailable
+
+Regulate the policy KL step online and initialize a rank-4 adapter along the principal input directions of the pretrained weights, with zero initial residual.
+
+Tables 1–2: PE-RL and Full RL achieved final five-checkpoint mean success of 70.6% and 70.5% on MT50, and 95.8% and 95.3% on LIBERO-90. PE-RL updated 0.40% of the action-expert adaptation scope on MT50 and 0.18% of the full model on LIBERO-90.
+
 ### [Embodied-Navigator: Point, Think, Memorize, and Align for Efficient Navigation](https://arxiv.org/abs/2608.17512v2)
 
 2026-08-18 · v2 · Score 56.95 · [15 GitHub stars](https://github.com/ZJU-OmniAI/Embodied-Navigator)
@@ -333,6 +373,14 @@ Section 3.3 and Tables 1 and 5: R2R-CE val unseen SR/SPL were 55.7/50.3 after SF
 Gemma-4-31B generates a reward machine from language and labels atomic events in image sequences. Tracking a belief over machine states lets RL use those noisy event labels to reward order-sensitive behavior. Online PPO uses a distilled proposition classifier.
 
 Sections 3–4 and Table 2: offline IQL on the 8×8 GeoGrid achieved 1.00 sequence success, 0.98 logic success and 0.95 safety success over five seeds; direct VLM sparse rewards yielded 0.14, 0.00 and 0.15. The loop score of 1.00 is normalized cycle count. Figure 2 reports that online PPO matches the corresponding oracle-label shaping baselines on GeoGrid. Navigation evidence comes from a toy grid; MiniWorld-Pickup additionally tests 3D object collection.
+
+### [Dissecting Advantage-Guided Post-Training for Vision-Language-Action Policies](https://arxiv.org/abs/2609.28161v1)
+
+2026-09-23 · 2609.28161v1 · Score 47.32 · Stars unavailable
+
+Estimate chunk-level n-step TD advantages with IQL, normalize them within source-specific state-value bins, and continuously weight policy training samples by the calibrated advantages.
+
+Table II, four physical bimanual tasks with 20 evaluation trials per task and condition: mean success was 74% with continuous weighting, 50% with hard filtering, 45% with DAgger, and 11% at SFT initialization.
 
 ### [GroundingVLN: Reasoning and Acting with Grounding for Vision-Language Navigation](https://arxiv.org/abs/2609.18581v3)
 
@@ -350,6 +398,14 @@ A shared VLM alternates between proposing image-space motion plans and critiquin
 
 Sections 4.3 and 5, Figure 4 and Table 1: on 984 held-out samples, RL reduced final Hausdorff planning error by 26% versus SFT. On Spot across six environments, the full model succeeded in 20/24 trials versus 15/24 for SFT with refinement and 11/24 for adapted Alpamayo. The offline reward ablation favored combining human preferences with geometric alignment.
 
+### [TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models](https://arxiv.org/abs/2608.07314v2)
+
+2026-08-07 · 2608.07314v2 · Score 38.93 · Stars unavailable
+
+Freeze the visual-language backbone and run separate TD3 loops, updating the action expert more often than the semantic projection.
+
+Table I, CALVIN ABC→D over three seeds: five-in-a-row success was 81.70% for TEMPO and 78.70% for single-loop FLOWER-RL. Mean chain lengths were 4.58 and 4.52.
+
 ### [Joint On-and-Off Policy Learning for Vision-and-Language Navigation](https://arxiv.org/abs/2607.13461v1)
 
 2026-07-15 · v1 · Score 34.82 · Stars unavailable
@@ -357,6 +413,14 @@ Sections 4.3 and 5, Figure 4 and Table 1: on 984 held-out samples, RL reduced fi
 JOP-VLN couples GRPO on sampled action chunks with imitation of oracle corrections from DAgger. Action-chunk feedback scores output format, exact oracle match, pose-change alignment and translation error. The imitation weight decays during training, and the sampling schedule prioritizes corrections.
 
 Sections III–IV and Tables I–II: R2R-CE val unseen SR/SPL were 69.9/64.9 with the full schedule, 67.5/62.8 with the GRPO-only final stage, and 68.1/60.7 with the imitation-only final stage. RxR-CE reached 68.0/59.3. The GRPO reward evaluates action chunks, while the final benchmark evaluates whole navigation episodes.
+
+### [Learning from Hindsight for VLA Reinforcement Learning](https://arxiv.org/abs/2607.09042v2)
+
+2026-07-10 · 2607.09042v2 · Score 33.93 · Stars unavailable
+
+Learning from Hindsight uses a VLM to describe what a failed rollout accomplished, rescores the entire low-reward group under that shared instruction, and adds a hindsight objective to the original GRPO update.
+
+Figure 3a: across four LIBERO-PRO suites, normalized gain matched the GRPO plateau after 6 versus about 30 training steps. Figure 5 and Appendix B.2: on one held-out Franka FR3 task with one training seed per method, evaluation success was 56% versus 22% after 160 training rollouts.
 
 ### [Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2606.31846v1)
 
@@ -366,6 +430,14 @@ Z-1 clones simulator states during the approach so GRPO can compare alternative 
 
 Section 4.2 and Appendix B, Table 1: mean success across 24 simulated RoboCasa tasks rose from 67.4% with scene-specific SFT to 80.6% with the final task-wise pipeline. Figure 2 isolates prefix variants on TurnOnSinkFaucet.
 
+### [TORL-VLA: Tactile Guided Online Reinforcement Learning for Contact-Rich Manipulation](https://arxiv.org/abs/2606.09337v3)
+
+2026-06-08 · 2606.09337v3 · Score 28.21 · Stars unavailable
+
+TORL-VLA routes short contact-critical windows to stage-specific online actors that refine wrench-aware action references. A separate critic cuts bootstrapping and applies a cost at human takeover boundaries.
+
+Table 1 and Appendix A.1: the cup–latch–egg sequence succeeded in 28/30 autonomous trials, versus 21/30 for the frozen wrench-aware reference and 23/30 for RLT. Table 2 isolates the censored critic on individual subtasks.
+
 ### [Trajectory-Diversity-Driven Robust Vision-and-Language Navigation](https://arxiv.org/abs/2603.15370v1)
 
 2026-03-16 · v1 · Score 23.59 · [5 GitHub stars](https://github.com/cocoastar/NavGRPO)
@@ -373,6 +445,22 @@ Section 4.2 and Appendix B, Table 1: mean success across 24 simulated RoboCasa t
 NavGRPO compares complete VLN trajectories starting from the same instruction. Geodesic goal distance and excess path length score the trajectory, stepwise progress weights the advantage, and hard-case replay revisits difficult instructions. Group-relative advantages replace a separate value network.
 
 Sections 3–4 and Tables 1–2: graph-based R2R val unseen SPL rose from 69.97 to 72.65 against ScaleVLN. Forcing the least probable action for the first three steps yielded 62.66 versus 47.77 SPL. In REVERIE val unseen, SPL rose from 41.84 to 43.55.
+
+### [Reinforcing VLAs in Task-Agnostic World Models](https://arxiv.org/abs/2605.12334v2)
+
+2026-05-12 · 2605.12334v2 · Score 23.39 · Stars unavailable
+
+RAW-Dream uses a frozen action-conditioned world model trained on task-agnostic play and Qwen3-VL rewards to improve a few-shot policy in imagination. It reruns apparent successes with fresh diffusion noise and suppresses their GRPO contribution when the verdict flips.
+
+Section 4.5 and Table 4: over 30 physical AgileX Piper trials per method per task, mean success across four tasks rose from 50.0% with three demonstrations per task to 71.7% after imagined RL. Appendix A.2 details the rollout filter.
+
+### [Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies](https://arxiv.org/abs/2605.00416v4)
+
+2026-05-01 · 2605.00416v4 · Score 21.43 · Stars unavailable
+
+Learning While Deploying learns a distributional value function with an entropy-adaptive quantile target and uses Q-learning via adjoint matching to update a shared flow policy from offline data and asynchronous fleet replay.
+
+Section V and Table I: across eight tasks on 16 Agibot G1 robots, the online policy scored 0.95 on average. On four long-horizon tasks its mean substep score was 0.91, versus 0.68 for SFT and 0.77 for RECAP. Appendix Table V gives the value-learning ablation.
 
 ### [Let's Reward Step-by-Step: Step-Aware Contrastive Alignment for Vision-Language Navigation in Continuous Environments](https://arxiv.org/abs/2603.09740v1)
 
@@ -389,3 +477,43 @@ Sections 3–4 and Table 2: the SFT, binary-reward RFT and full SACA variants re
 VLLR decomposes the task from language and a scene graph. Nova Pro estimates progress from adjacent observations and the subgoal sequence. Filtered increments initialize the PPO value function for 200,000 steps; later training uses sparse task success and policy self-certainty without further VLM queries.
 
 Sections III–IV and Tables I–III: on held-out CHORES houses, ObjectNav success/SEL were 87.6/77.7 versus sparse-reward FLaRe at 85.0/67.6. Out-of-distribution affordance navigation reached 90.1/78.2 versus 79.7/70.6. RoomVisit success rose from 60.87 to 68.3 while SEL fell from 65.7 to 64.8. SEL weights success by episode length.
+
+### [Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning](https://arxiv.org/abs/2603.11653v3)
+
+2026-03-12 · 2603.11653v3 · Score 12.50 · Stars unavailable
+
+Sequential on-policy GRPO with LoRA adapts an initialized VLA to one manipulation task at a time without replaying earlier tasks.
+
+Table 1 reports final mean success across five simulated LIBERO-Spatial training tasks of 81.2% for sequential fine-tuning, 80.2% for expert replay, and 85.8% for the multitask oracle. Sequential fine-tuning had 0.3 percentage points of mean forgetting across earlier tasks.
+
+### [Beyond Imitation: Reinforcement Learning-Based Sim-Real Co-Training for VLA Models](https://arxiv.org/abs/2602.12628v5)
+
+2026-02-13 · 2602.12628v5 · Score 7.68 · Stars unavailable
+
+RL-Co initializes on mixed simulated and real demonstrations, then combines RL on simulated rollouts with a supervised loss on real demonstrations.
+
+Table 1 and Appendix D.1 report macro-average success on four physical Franka tabletop tasks. Compared with SFT co-training, RL-Co raised OpenVLA from 40.0% to 64.0% and π0.5 from 45.9% to 66.1%, using two evaluation sessions per trained checkpoint.
+
+### [RL-VLA³: A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training](https://arxiv.org/abs/2602.05765v3)
+
+2026-02-05 · 2602.05765v3 · Score 6.25 · Stars unavailable
+
+RL-VLA³ uses dynamic inference batching and environment sharding to overlap simulator stepping, action inference, and policy updates.
+
+Section 4.3, Table 1(a) reports throughput of 162.75 with the synchronous baseline, 229.68 with asynchronous rollouts, and 383.40 with asynchronous rollouts and training for LIBERO with π0.5 in hybrid placement on eight GPUs.
+
+### [SA-VLA: Spatially-Aware Flow-Matching for Vision-Language-Action Reinforcement Learning](https://arxiv.org/abs/2602.00743v1)
+
+2026-01-31 · 2602.00743v1 · Score 5.36 · Stars unavailable
+
+SA-VLA combines multi-view spatial tokens, reach–place–leave progress rewards, and spatially conditioned, annealed exploration noise for PPO fine-tuning.
+
+Section 4.6, Table 2 reports 83.75% success on the simulated few-shot LIBERO-PLUS spatial-perturbation subset with the full method, 83.00% without SCAN, and 77.50% after also removing dense rewards.
+
+### [SOP: A Scalable Online Post-Training System for Vision-Language-Action Models](https://arxiv.org/abs/2601.03044v1)
+
+2026-01-06 · 2601.03044v1 · Score 0.89 · Stars unavailable
+
+SOP streams physical robot rollouts and human interventions to a central learner that mixes new experience with offline data and refreshes a shared RECAP policy between episodes.
+
+Section V-C and Figure 4 report success with RECAP alone and SOP + RECAP, respectively: 76% and 85% for grocery restocking, 86% and 92% for laundry folding, and 90% and 96% for box assembly. Each task or grocery variant had 50 trials.
