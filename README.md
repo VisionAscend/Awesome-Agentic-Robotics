@@ -10,6 +10,14 @@ Scope: first public release from 1 January through 3 December 2026. Each section
 
 ## Harness
 
+### [ArbiterVLN: Bounded Test-Time Arbitration for Vision-and-Language Navigation](https://arxiv.org/abs/2612.01567v1)
+
+2026-12-01 · v1 · Score 66.00 · [2 GitHub stars](https://github.com/HYW1083/ArbiterVLN)
+
+A Move Critic estimates actions remaining to reach the goal, and a Stop Critic predicts successful termination. Both learn from simulator-labeled rollouts of a frozen VLM policy. At inference, bounded adjustments to action likelihoods let the critics overturn weak preferences while preserving decisions with sufficiently large margins.
+
+Sections 3–4 and Tables 1–2: across three frozen policies and two VLN-CE val-unseen benchmarks, success increased by 1.9–4.4 percentage points. For StreamVLN on R2R-CE, SR/SPL rose from 56.82/50.56 to 61.17/53.82. Removing the arbitration bound decreased its SR by 16.4 points against the original policy. These are supervised critics deployed at inference.
+
 ### [Introducing Gemini Robotics ER 2](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/)
 
 2026-07-30 · Gemini Robotics ER 2 launch blog, July 30, 2026 · Score 65.50 · [125 GitHub stars](https://github.com/google-gemini/robotics-samples)
@@ -157,3 +165,75 @@ A contact graph and differentiable rigid-body simulation jointly refine poses an
 Table III, Franka tabletop scenes with 4–7 objects: GSO and Toy4K reconstruction stability reached 71.6% and 73.3% versus 0% and 15.0% for SAM3D+ICP. Physical decluttering success reached 70% and 80% versus 0% on both sets. Initial geometric error was higher than the baseline.
 
 ## RL
+
+### [LightNav-0: Eliciting VLM Spatial Intelligence for Generalist Embodied Navigation](https://arxiv.org/abs/2608.30935v2)
+
+2026-08-31 · v2 · Score 82.14 · [830 GitHub stars](https://github.com/lightorigins/LightNav-0)
+
+A Qwen3-VL-4B policy predicts affordance and object points alongside quantized motion tokens. After supervised training with DAgger data, online GRPO applies a shared trajectory advantage to every action block. Instruction following, object search and tracking each use their own simulator-derived terminal score.
+
+Online RL Post-training and Tables III–V: monocular R2R/RxR SR/SPL were 68.5/62.8 and 73.6/64.5; HM3D v2 ObjectNav was 77.2/41.5. Table X reports R2R 59.5/55.8 without pointing supervision. That ablation isolates pointing supervision; the headline results describe the complete pipeline.
+
+### [Embodied-Navigator: Point, Think, Memorize, and Align for Efficient Navigation](https://arxiv.org/abs/2608.17512v2)
+
+2026-08-18 · v2 · Score 56.95 · [15 GitHub stars](https://github.com/ZJU-OmniAI/Embodied-Navigator)
+
+Two-level GRPO combines advantages from local action branches and complete trajectories. Local terms score goal approach, collisions, stopping, reasoning utility and format. Global terms score success, path efficiency and reasoning frequency. Annealed guidance shifts sampling toward autonomous rollouts.
+
+Section 3.3 and Tables 1 and 5: R2R-CE val unseen SR/SPL were 55.7/50.3 after SFT, 59.3/52.1 with trajectory advantages alone, 63.4/56.0 with two levels and no annealed guidance, and 66.2/58.8 for the full method. The full method reached 65.7/56.9 on RxR-CE. The policy selects among four RGB views and uses depth downstream to execute pixel waypoints.
+
+### [RM-VLM: From Natural-Language Task Descriptions to Vision-Grounded Reward Machines](https://arxiv.org/abs/2611.08308v1)
+
+2026-11-05 · v1 · Score 55.00 · Stars unavailable
+
+Gemma-4-31B generates a reward machine from language and labels atomic events in image sequences. Tracking a belief over machine states lets RL use those noisy event labels to reward order-sensitive behavior. Online PPO uses a distilled proposition classifier.
+
+Sections 3–4 and Table 2: offline IQL on the 8×8 GeoGrid achieved 1.00 sequence success, 0.98 logic success and 0.95 safety success over five seeds; direct VLM sparse rewards yielded 0.14, 0.00 and 0.15. The loop score of 1.00 is normalized cycle count. Figure 2 reports that online PPO matches the corresponding oracle-label shaping baselines on GeoGrid. Navigation evidence comes from a toy grid; MiniWorld-Pickup additionally tests 3D object collection.
+
+### [GroundingVLN: Reasoning and Acting with Grounding for Vision-Language Navigation](https://arxiv.org/abs/2609.18581v3)
+
+2026-09-16 · v3 · Score 46.07 · [0 GitHub stars](https://github.com/Teacher-Tom/GroundingVLN)
+
+GEAR uses anchor-conditioned GRPO. It projects a predicted image point into 3D and scores traversability, alignment with the reference route, progress and endpoint error. Further terms score action, subtask and visual grounding consistency.
+
+Section 3.5 and Tables 1–3: R2R-CE val unseen SR/SPL were 69.9/64.1 with GEAR, 57.2/49.5 without it, and 66.2/60.7 with a 2D pixel-distance reward. Full-model RxR-CE SR/SPL were 75.1/62.0; training on R2R alone gave 59.9/48.2 on RxR-CE.
+
+### [Foresight: Iterative Reasoning About Clues that Matter for Navigation](https://arxiv.org/abs/2606.12550v1)
+
+2026-06-10 · v1 · Score 39.84 · [6 GitHub stars](https://github.com/ut-amrl/foresight_public)
+
+A shared VLM alternates between proposing image-space motion plans and critiquing their fit to the instruction and scene. A separate reward head trained on human plan preferences combines with geometric expert alignment to score the final plan for GRPO. Critiques receive indirect supervision through the effect they have on refinement.
+
+Sections 4.3 and 5, Figure 4 and Table 1: on 984 held-out samples, RL reduced final Hausdorff planning error by 26% versus SFT. On Spot across six environments, the full model succeeded in 20/24 trials versus 15/24 for SFT with refinement and 11/24 for adapted Alpamayo. The offline reward ablation favored combining human preferences with geometric alignment.
+
+### [Joint On-and-Off Policy Learning for Vision-and-Language Navigation](https://arxiv.org/abs/2607.13461v1)
+
+2026-07-15 · v1 · Score 34.82 · Stars unavailable
+
+JOP-VLN couples GRPO on sampled action chunks with imitation of oracle corrections from DAgger. Action-chunk feedback scores output format, exact oracle match, pose-change alignment and translation error. The imitation weight decays during training, and the sampling schedule prioritizes corrections.
+
+Sections III–IV and Tables I–II: R2R-CE val unseen SR/SPL were 69.9/64.9 with the full schedule, 67.5/62.8 with the GRPO-only final stage, and 68.1/60.7 with the imitation-only final stage. RxR-CE reached 68.0/59.3. The GRPO reward evaluates action chunks, while the final benchmark evaluates whole navigation episodes.
+
+### [Trajectory-Diversity-Driven Robust Vision-and-Language Navigation](https://arxiv.org/abs/2603.15370v1)
+
+2026-03-16 · v1 · Score 23.59 · [5 GitHub stars](https://github.com/cocoastar/NavGRPO)
+
+NavGRPO compares complete VLN trajectories starting from the same instruction. Geodesic goal distance and excess path length score the trajectory, stepwise progress weights the advantage, and hard-case replay revisits difficult instructions. Group-relative advantages replace a separate value network.
+
+Sections 3–4 and Tables 1–2: graph-based R2R val unseen SPL rose from 69.97 to 72.65 against ScaleVLN. Forcing the least probable action for the first three steps yielded 62.66 versus 47.77 SPL. In REVERIE val unseen, SPL rose from 41.84 to 43.55.
+
+### [Let's Reward Step-by-Step: Step-Aware Contrastive Alignment for Vision-Language Navigation in Continuous Environments](https://arxiv.org/abs/2603.09740v1)
+
+2026-03-10 · v1 · Score 20.17 · [3 GitHub stars](https://github.com/lhy-zju/SACA)
+
+SACA combines CLIP landmark similarity, GroundingDINO detections and SAM3 masks to audit navigation steps. It resamples suffixes from estimated divergence points in mixed-outcome groups and uses the visual process score to rank informative failures when all rollouts fail.
+
+Sections 3–4 and Table 2: the SFT, binary-reward RFT and full SACA variants reached R2R-CE val unseen SR/SPL of 52.8/47.2, 54.1/48.8 and 60.3/55.1. The corresponding RxR-CE values were 48.6/42.5, 49.9/43.0 and 60.3/49.8. The component ablation also tests process scoring and all-failure rescue before adding repair resampling.
+
+### [Generalizable Dense Reward for Long-Horizon Robotic Tasks](https://arxiv.org/abs/2604.00055v2)
+
+2026-03-31 · v2 · Score 15.89 · Stars unavailable
+
+VLLR decomposes the task from language and a scene graph. Nova Pro estimates progress from adjacent observations and the subgoal sequence. Filtered increments initialize the PPO value function for 200,000 steps; later training uses sparse task success and policy self-certainty without further VLM queries.
+
+Sections III–IV and Tables I–III: on held-out CHORES houses, ObjectNav success/SEL were 87.6/77.7 versus sparse-reward FLaRe at 85.0/67.6. Out-of-distribution affordance navigation reached 90.1/78.2 versus 79.7/70.6. RoomVisit success rose from 60.87 to 68.3 while SEL fell from 65.7 to 64.8. SEL weights success by episode length.
