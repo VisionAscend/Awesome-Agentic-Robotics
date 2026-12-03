@@ -10,6 +10,22 @@ Scope: first public release from 1 January through 3 December 2026. Each section
 
 ## Harness
 
+### [The frontier of robot use is moving](https://robotworldai.github.io/blog/v1.1/)
+
+2026-11-30 · RobotWorld Blog V1.1 · Score 83.07 · [58 GitHub stars](https://github.com/robotworldai/robotworld)
+
+RobotWorld’s ball-catching example suggests that post-contact stabilization can determine whether a seemingly successful interception earns a pass.
+
+In the reported Franka trajectories, GPT-6 Astra moved the cup toward the interception but the ball bounced off the rim. GPT-6.2 Astra followed the ball through contact, braked and leveled the cup, and kept the ball inside through the verifier’s final check. This is a comparison of individual trajectories.
+
+### [Comparing Fable 5.1 to Fable 5 on robotic manipulation](https://anthropic.robocurve.org/fable-5.1/)
+
+2026-09-03 · Article; Inspect Robots 0.58.0 · Score 82.39 · [791 GitHub stars](https://github.com/robocurve/inspect-robots)
+
+Stage scoring locates the main bottleneck at different points in the two tasks: grasping the block and seating the puzzle piece.
+
+The 80 trials used a five-stage human rubric and alternated the models within each task. Fable 5 stopped at contact in 13 of 20 bowl trials, while Fable 5.1 brought the puzzle piece above the groove in 11 trials that still fell short of insertion.
+
 ### [ArbiterVLN: Bounded Test-Time Arbitration for Vision-and-Language Navigation](https://arxiv.org/abs/2612.01567v1)
 
 2026-12-01 · v1 · Score 66.00 · [2 GitHub stars](https://github.com/HYW1083/ArbiterVLN)
@@ -25,6 +41,14 @@ Sections 3–4 and Tables 1–2: across three frozen policies and two VLN-CE val
 Stream robot observations to a VLM while skills execute. The VLM selects tools, tracks progress, and can use video evidence to decide whether to advance or retry.
 
 Steven Hansen and Peng Xu describe physical Spot fetching popcorn through its navigation and manipulator APIs. Their physical-agent chart reports 60.0% success when controlling a real-robot VLA versus 48.6% for ER 1.6. Separate video evaluations report 57.4% progress classification accuracy and 91.3% moment-finding accuracy with 0.96 s mean absolute distance.
+
+### [Benchmarking Frontier LLMs on Robots](https://pantograph.com/journal/vlm-harness)
+
+2026-09 · Unversioned article · Score 43.39 · Stars unavailable
+
+A shared wall-clock budget makes response latency part of the robot-control comparison because each faster turn can buy another chance to observe and correct.
+
+Across 160 blindly graded Pandroid rollouts at low effort, Astra completed 36% and Fable 5.1 completed 15% under a 20-minute or 96-turn cap. The authors observed faster turns from Astra and report that high effort lowered success for both models in a preliminary single-task test.
 
 ### [Tools for Your To Do List with Spot and Gemini Robotics](https://bostondynamics.com/blog/tools-for-your-to-do-list-with-spot-and-gemini-robotics/)
 
@@ -261,6 +285,14 @@ Sections 4.3 and 5, Figure 4 and Table 1: on 984 held-out samples, RL reduced fi
 JOP-VLN couples GRPO on sampled action chunks with imitation of oracle corrections from DAgger. Action-chunk feedback scores output format, exact oracle match, pose-change alignment and translation error. The imitation weight decays during training, and the sampling schedule prioritizes corrections.
 
 Sections III–IV and Tables I–II: R2R-CE val unseen SR/SPL were 69.9/64.9 with the full schedule, 67.5/62.8 with the GRPO-only final stage, and 68.1/60.7 with the imitation-only final stage. RxR-CE reached 68.0/59.3. The GRPO reward evaluates action chunks, while the final benchmark evaluates whole navigation episodes.
+
+### [Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2606.31846v1)
+
+2026-06-30 · 2606.31846v1 · Score 32.14 · Stars unavailable
+
+Z-1 clones simulator states during the approach so GRPO can compare alternative manipulation actions from a common starting point, with progressive branching retaining more trainable approach actions.
+
+Section 4.2 and Appendix B, Table 1: mean success across 24 simulated RoboCasa tasks rose from 67.4% with scene-specific SFT to 80.6% with the final task-wise pipeline. Figure 2 isolates prefix variants on TurnOnSinkFaucet.
 
 ### [Trajectory-Diversity-Driven Robust Vision-and-Language Navigation](https://arxiv.org/abs/2603.15370v1)
 

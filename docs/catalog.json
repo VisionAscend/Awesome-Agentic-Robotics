@@ -12,6 +12,30 @@
     "score": 89.55
   },
   {
+    "title": "The frontier of robot use is moving",
+    "date": "2026-11-30",
+    "url": "https://robotworldai.github.io/blog/v1.1/",
+    "version": "RobotWorld Blog V1.1",
+    "insight": "RobotWorld’s ball-catching example suggests that post-contact stabilization can determine whether a seemingly successful interception earns a pass.",
+    "evidence": "In the reported Franka trajectories, GPT-6 Astra moved the cup toward the interception but the ball bounced off the rim. GPT-6.2 Astra followed the ball through contact, braked and leveled the cup, and kept the ball inside through the verifier’s final check. This is a comparison of individual trajectories.",
+    "heatUrl": "https://github.com/robotworldai/robotworld",
+    "heat": 58,
+    "section": "Harness",
+    "score": 83.07
+  },
+  {
+    "title": "Comparing Fable 5.1 to Fable 5 on robotic manipulation",
+    "date": "2026-09-03",
+    "url": "https://anthropic.robocurve.org/fable-5.1/",
+    "version": "Article; Inspect Robots 0.58.0",
+    "insight": "Stage scoring locates the main bottleneck at different points in the two tasks: grasping the block and seating the puzzle piece.",
+    "evidence": "The 80 trials used a five-stage human rubric and alternated the models within each task. Fable 5 stopped at contact in 13 of 20 bowl trials, while Fable 5.1 brought the puzzle piece above the groove in 11 trials that still fell short of insertion.",
+    "heatUrl": "https://github.com/robocurve/inspect-robots",
+    "heat": 791,
+    "section": "Harness",
+    "score": 82.39
+  },
+  {
     "title": "LightNav-0: Eliciting VLM Spatial Intelligence for Generalist Embodied Navigation",
     "date": "2026-08-31",
     "url": "https://arxiv.org/abs/2608.30935v2",
@@ -276,6 +300,18 @@
     "score": 44.82
   },
   {
+    "title": "Benchmarking Frontier LLMs on Robots",
+    "date": "2026-09",
+    "url": "https://pantograph.com/journal/vlm-harness",
+    "version": "Unversioned article",
+    "insight": "A shared wall-clock budget makes response latency part of the robot-control comparison because each faster turn can buy another chance to observe and correct.",
+    "evidence": "Across 160 blindly graded Pandroid rollouts at low effort, Astra completed 36% and Fable 5.1 completed 15% under a 20-minute or 96-turn cap. The authors observed faster turns from Astra and report that high effort lowered success for both models in a preliminary single-task test.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "Harness",
+    "score": 43.39
+  },
+  {
     "title": "Video2DoorTraversal: Push Door Traversal via Simulated Door Twins",
     "date": "2026-08-20",
     "url": "https://arxiv.org/abs/2608.20251v1",
@@ -345,6 +381,18 @@
     "heatUrl": null,
     "heat": null,
     "section": "Simulation",
+    "score": 32.14
+  },
+  {
+    "title": "Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models",
+    "date": "2026-06-30",
+    "url": "https://arxiv.org/abs/2606.31846v1",
+    "version": "2606.31846v1",
+    "insight": "Z-1 clones simulator states during the approach so GRPO can compare alternative manipulation actions from a common starting point, with progressive branching retaining more trainable approach actions.",
+    "evidence": "Section 4.2 and Appendix B, Table 1: mean success across 24 simulated RoboCasa tasks rose from 67.4% with scene-specific SFT to 80.6% with the final task-wise pipeline. Figure 2 isolates prefix variants on TurnOnSinkFaucet.",
+    "heatUrl": null,
+    "heat": null,
+    "section": "RL",
     "score": 32.14
   },
   {
